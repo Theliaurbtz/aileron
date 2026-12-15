@@ -1,0 +1,3214 @@
+{
+ "version": 1,
+ "generatedAt": "2026-10-17T14:10:52Z",
+ "sources": {
+  "titleList": "community popularity list (titles only, no links)",
+  "dats": "libretro-database metadat/no-intro (2026-10-07)",
+  "covers": "libretro-thumbnails",
+  "upr": "Universal Pokemon Randomizer ZX gen1-5 offsets INI",
+  "dats3ds": "libretro-database metadat/no-intro Nintendo 3DS (serials); title IDs of the cartridges"
+ },
+ "games": [
+  {
+   "id": "pokemon-red",
+   "title": "Pokémon Red Version",
+   "titleDe": "Pokémon Rote Edition",
+   "system": "gb",
+   "generation": 1,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - Red Version (USA, Europe) (SGB Enhanced)",
+   "serial": "POKEMON RED",
+   "headerTitle": "POKEMON RED",
+   "gameCode": null,
+   "productCode": "APAU",
+   "crc32": [
+    "9F7FDD53"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Red Version (USA, Europe) (SGB Enhanced)",
+     "crc32": "9F7FDD53",
+     "sizeBytes": 1048576,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 1998,
+   "color": "#A8443F",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Red%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-red.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Titles/Pokemon%20-%20Red%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png"
+  },
+  {
+   "id": "pokemon-blue",
+   "title": "Pokémon Blue Version",
+   "titleDe": "Pokémon Blaue Edition",
+   "system": "gb",
+   "generation": 1,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - Blue Version (USA, Europe) (SGB Enhanced)",
+   "serial": "POKEMON BLUE",
+   "headerTitle": "POKEMON BLUE",
+   "gameCode": null,
+   "productCode": "APEE",
+   "crc32": [
+    "D6DA8A1A"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Blue Version (USA, Europe) (SGB Enhanced)",
+     "crc32": "D6DA8A1A",
+     "sizeBytes": 1048576,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 1998,
+   "color": "#3E5F8A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Blue%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-blue.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Titles/Pokemon%20-%20Blue%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png"
+  },
+  {
+   "id": "pokemon-green-jp",
+   "title": "Pokémon Green Version",
+   "titleDe": "Pokémon Grüne Edition",
+   "system": "gb",
+   "generation": 1,
+   "region": "Japan",
+   "noIntroName": "Pocket Monsters - Midori (Japan) (SGB Enhanced)",
+   "serial": "POKEMON GREEN",
+   "headerTitle": "POKEMON GREEN",
+   "gameCode": null,
+   "crc32": [
+    "BAEACD2B",
+    "37AE8DC4"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pocket Monsters - Midori (Japan) (SGB Enhanced)",
+     "crc32": "BAEACD2B",
+     "sizeBytes": 524288,
+     "revision": 0,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pocket Monsters - Midori (Japan) (Rev 1) (SGB Enhanced)",
+     "crc32": "37AE8DC4",
+     "sizeBytes": 524288,
+     "revision": 1,
+     "uprSupported": false
+    }
+   ],
+   "releaseYear": 1996,
+   "color": "#4F7A4A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pocket%20Monsters%20-%20Midori%20%28Japan%29%20%28SGB%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-green-jp.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Titles/Pocket%20Monsters%20-%20Midori%20%28Japan%29%20%28SGB%20Enhanced%29.png",
+   "notes": "Japan-only release (Pocket Monsters Midori); titleDe is the common German name, not an official German release."
+  },
+  {
+   "id": "pokemon-yellow",
+   "title": "Pokémon Yellow Version: Special Pikachu Edition",
+   "titleDe": "Pokémon Gelbe Edition – Special Pikachu Edition",
+   "system": "gb",
+   "generation": 1,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe) (CGB+SGB Enhanced)",
+   "serial": "POKEMON YELLOW",
+   "headerTitle": "POKEMON YELLOW",
+   "gameCode": null,
+   "productCode": "APSU",
+   "crc32": [
+    "7D527D62"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe) (CGB+SGB Enhanced)",
+     "crc32": "7D527D62",
+     "sizeBytes": 1048576,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 1999,
+   "color": "#C9A93B",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Yellow%20Version%20-%20Special%20Pikachu%20Edition%20%28USA%2C%20Europe%29%20%28CGB%2BSGB%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-yellow.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Titles/Pokemon%20-%20Yellow%20Version%20-%20Special%20Pikachu%20Edition%20%28USA%2C%20Europe%29%20%28CGB%2BSGB%20Enhanced%29.png"
+  },
+  {
+   "id": "pokemon-red-de",
+   "title": "Pokémon Red Version",
+   "titleDe": "Pokémon Rote Edition",
+   "system": "gb",
+   "generation": 1,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Rote Edition (Germany) (SGB Enhanced)",
+   "serial": "POKEMON RED",
+   "headerTitle": "POKEMON RED",
+   "gameCode": null,
+   "crc32": [
+    "89197825"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Rote Edition (Germany) (SGB Enhanced)",
+     "crc32": "89197825",
+     "sizeBytes": 1048576,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 1999,
+   "color": "#A8443F",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Rote%20Edition%20%28Germany%29%20%28SGB%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-red-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Titles/Pokemon%20-%20Rote%20Edition%20%28Germany%29%20%28SGB%20Enhanced%29.png",
+   "variantOf": "pokemon-red"
+  },
+  {
+   "id": "pokemon-blue-de",
+   "title": "Pokémon Blue Version",
+   "titleDe": "Pokémon Blaue Edition",
+   "system": "gb",
+   "generation": 1,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Blaue Edition (Germany) (SGB Enhanced)",
+   "serial": "POKEMON BLUE",
+   "headerTitle": "POKEMON BLUE",
+   "gameCode": null,
+   "crc32": [
+    "9C336307"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Blaue Edition (Germany) (SGB Enhanced)",
+     "crc32": "9C336307",
+     "sizeBytes": 1048576,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 1999,
+   "color": "#3E5F8A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Blaue%20Edition%20%28Germany%29%20%28SGB%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-blue-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Titles/Pokemon%20-%20Blaue%20Edition%20%28Germany%29%20%28SGB%20Enhanced%29.png",
+   "variantOf": "pokemon-blue"
+  },
+  {
+   "id": "pokemon-yellow-de",
+   "title": "Pokémon Yellow Version: Special Pikachu Edition",
+   "titleDe": "Pokémon Gelbe Edition – Special Pikachu Edition",
+   "system": "gb",
+   "generation": 1,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Gelbe Edition - Special Pikachu Edition (Germany) (CGB+SGB Enhanced)",
+   "serial": "POKEMON YELAPSD",
+   "headerTitle": "POKEMON YELAPSD",
+   "gameCode": null,
+   "crc32": [
+    "7A01E45A"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Gelbe Edition - Special Pikachu Edition (Germany) (CGB+SGB Enhanced)",
+     "crc32": "7A01E45A",
+     "sizeBytes": 1048576,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2000,
+   "color": "#C9A93B",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Gelbe%20Edition%20-%20Special%20Pikachu%20Edition%20%28Germany%29%20%28CGB%2BSGB%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-yellow-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Titles/Pokemon%20-%20Gelbe%20Edition%20-%20Special%20Pikachu%20Edition%20%28Germany%29%20%28CGB%2BSGB%20Enhanced%29.png",
+   "variantOf": "pokemon-yellow"
+  },
+  {
+   "id": "pokemon-gold",
+   "title": "Pokémon Gold Version",
+   "titleDe": "Pokémon Goldene Edition",
+   "system": "gbc",
+   "generation": 2,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible)",
+   "serial": "POKEMON_GLD",
+   "headerTitle": "POKEMON_GLD",
+   "gameCode": "AAUE",
+   "crc32": [
+    "6BDE3C3E"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible)",
+     "crc32": "6BDE3C3E",
+     "sizeBytes": 2097152,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2000,
+   "color": "#B08D3C",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Gold%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
+   "coverLocal": "assets/covers/pokemon-gold.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Titles/Pokemon%20-%20Gold%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png"
+  },
+  {
+   "id": "pokemon-silver",
+   "title": "Pokémon Silver Version",
+   "titleDe": "Pokémon Silberne Edition",
+   "system": "gbc",
+   "generation": 2,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - Silver Version (USA, Europe) (SGB Enhanced) (GB Compatible)",
+   "serial": "POKEMON_SLV",
+   "headerTitle": "POKEMON_SLV",
+   "gameCode": "AAXE",
+   "crc32": [
+    "8AD48636"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Silver Version (USA, Europe) (SGB Enhanced) (GB Compatible)",
+     "crc32": "8AD48636",
+     "sizeBytes": 2097152,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2000,
+   "color": "#8C929A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Silver%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
+   "coverLocal": "assets/covers/pokemon-silver.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Titles/Pokemon%20-%20Silver%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png"
+  },
+  {
+   "id": "pokemon-crystal",
+   "title": "Pokémon Crystal Version",
+   "titleDe": "Pokémon Kristall-Edition",
+   "system": "gbc",
+   "generation": 2,
+   "region": "USA",
+   "noIntroName": "Pokemon - Crystal Version (USA)",
+   "serial": "PM_CRYSTAL",
+   "headerTitle": "PM_CRYSTAL",
+   "gameCode": "BYTE",
+   "productCode": "BYTE",
+   "crc32": [
+    "EE6F5188",
+    "3358E30A"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Crystal Version (USA)",
+     "crc32": "EE6F5188",
+     "sizeBytes": 2097152,
+     "revision": 0,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pokemon - Crystal Version (USA, Europe) (Rev 1)",
+     "crc32": "3358E30A",
+     "sizeBytes": 2097152,
+     "revision": 1,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2001,
+   "color": "#5C8FA3",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Crystal%20Version%20%28USA%29.png",
+   "coverLocal": "assets/covers/pokemon-crystal.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Titles/Pokemon%20-%20Crystal%20Version%20%28USA%29.png"
+  },
+  {
+   "id": "pokemon-gold-de",
+   "title": "Pokémon Gold Version",
+   "titleDe": "Pokémon Goldene Edition",
+   "system": "gbc",
+   "generation": 2,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Goldene Edition (Germany) (SGB Enhanced) (GB Compatible)",
+   "serial": "POKEMON_GLD",
+   "headerTitle": "POKEMON_GLD",
+   "gameCode": "AAUD",
+   "crc32": [
+    "4889DFAA"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Goldene Edition (Germany) (SGB Enhanced) (GB Compatible)",
+     "crc32": "4889DFAA",
+     "sizeBytes": 2097152,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2001,
+   "color": "#B08D3C",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Goldene%20Edition%20%28Germany%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
+   "coverLocal": "assets/covers/pokemon-gold-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Titles/Pokemon%20-%20Goldene%20Edition%20%28Germany%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
+   "variantOf": "pokemon-gold"
+  },
+  {
+   "id": "pokemon-silver-de",
+   "title": "Pokémon Silver Version",
+   "titleDe": "Pokémon Silberne Edition",
+   "system": "gbc",
+   "generation": 2,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Silberne Edition (Germany) (SGB Enhanced) (GB Compatible)",
+   "serial": "POKEMON_SLV",
+   "headerTitle": "POKEMON_SLV",
+   "gameCode": "AAXD",
+   "crc32": [
+    "96C9DB95"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Silberne Edition (Germany) (SGB Enhanced) (GB Compatible)",
+     "crc32": "96C9DB95",
+     "sizeBytes": 2097152,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2001,
+   "color": "#8C929A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Silberne%20Edition%20%28Germany%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
+   "coverLocal": "assets/covers/pokemon-silver-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Titles/Pokemon%20-%20Silberne%20Edition%20%28Germany%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
+   "variantOf": "pokemon-silver"
+  },
+  {
+   "id": "pokemon-crystal-de",
+   "title": "Pokémon Crystal Version",
+   "titleDe": "Pokémon Kristall-Edition",
+   "system": "gbc",
+   "generation": 2,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Kristall-Edition (Germany)",
+   "serial": "PM_CRYSTAL",
+   "headerTitle": "PM_CRYSTAL",
+   "gameCode": "BYTD",
+   "crc32": [
+    "616D85DE"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Kristall-Edition (Germany)",
+     "crc32": "616D85DE",
+     "sizeBytes": 2097152,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2001,
+   "color": "#5C8FA3",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Kristall-Edition%20%28Germany%29.png",
+   "coverLocal": "assets/covers/pokemon-crystal-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Titles/Pokemon%20-%20Kristall-Edition%20%28Germany%29.png",
+   "variantOf": "pokemon-crystal",
+   "uncertain": true,
+   "uncertainFields": [
+    "headerTitle"
+   ]
+  },
+  {
+   "id": "pokemon-ruby",
+   "title": "Pokémon Ruby Version",
+   "titleDe": "Pokémon Rubin-Edition",
+   "system": "gba",
+   "generation": 3,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - Ruby Version (USA, Europe)",
+   "serial": "AXVE",
+   "crc32": [
+    "F0815EE7",
+    "61641576",
+    "AEAC73E6"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Ruby Version (USA, Europe)",
+     "crc32": "F0815EE7",
+     "sizeBytes": 16777216,
+     "revision": 0,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pokemon - Ruby Version (USA, Europe) (Rev 1)",
+     "crc32": "61641576",
+     "sizeBytes": 16777216,
+     "revision": 1,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pokemon - Ruby Version (USA, Europe) (Rev 2)",
+     "crc32": "AEAC73E6",
+     "sizeBytes": 16777216,
+     "revision": 2,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2003,
+   "color": "#9E3B4A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Ruby%20Version%20%28USA%2C%20Europe%29.png",
+   "coverLocal": "assets/covers/pokemon-ruby.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Pokemon%20-%20Ruby%20Version%20%28USA%2C%20Europe%29.png"
+  },
+  {
+   "id": "pokemon-sapphire",
+   "title": "Pokémon Sapphire Version",
+   "titleDe": "Pokémon Saphir-Edition",
+   "system": "gba",
+   "generation": 3,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - Sapphire Version (USA, Europe)",
+   "serial": "AXPE",
+   "crc32": [
+    "554DEDC4",
+    "BAFEDAE5",
+    "9CC4410E"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Sapphire Version (USA, Europe)",
+     "crc32": "554DEDC4",
+     "sizeBytes": 16777216,
+     "revision": 0,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pokemon - Sapphire Version (USA, Europe) (Rev 1)",
+     "crc32": "BAFEDAE5",
+     "sizeBytes": 16777216,
+     "revision": 1,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pokemon - Sapphire Version (USA, Europe) (Rev 2)",
+     "crc32": "9CC4410E",
+     "sizeBytes": 16777216,
+     "revision": 2,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2003,
+   "color": "#34558B",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Sapphire%20Version%20%28USA%2C%20Europe%29.png",
+   "coverLocal": "assets/covers/pokemon-sapphire.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Pokemon%20-%20Sapphire%20Version%20%28USA%2C%20Europe%29.png"
+  },
+  {
+   "id": "pokemon-firered",
+   "title": "Pokémon FireRed Version",
+   "titleDe": "Pokémon Feuerrote Edition",
+   "system": "gba",
+   "generation": 3,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - FireRed Version (USA, Europe)",
+   "serial": "BPRE",
+   "crc32": [
+    "DD88761C",
+    "84EE4776"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - FireRed Version (USA, Europe)",
+     "crc32": "DD88761C",
+     "sizeBytes": 16777216,
+     "revision": 0,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pokemon - FireRed Version (USA, Europe) (Rev 1)",
+     "crc32": "84EE4776",
+     "sizeBytes": 16777216,
+     "revision": 1,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2004,
+   "color": "#B4553A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20FireRed%20Version%20%28USA%2C%20Europe%29.png",
+   "coverLocal": "assets/covers/pokemon-firered.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Pokemon%20-%20FireRed%20Version%20%28USA%2C%20Europe%29.png"
+  },
+  {
+   "id": "pokemon-leafgreen",
+   "title": "Pokémon LeafGreen Version",
+   "titleDe": "Pokémon Blattgrüne Edition",
+   "system": "gba",
+   "generation": 3,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - LeafGreen Version (USA, Europe)",
+   "serial": "BPGE",
+   "crc32": [
+    "D69C96CC",
+    "DAFFECEC"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - LeafGreen Version (USA, Europe)",
+     "crc32": "D69C96CC",
+     "sizeBytes": 16777216,
+     "revision": 0,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pokemon - LeafGreen Version (USA, Europe) (Rev 1)",
+     "crc32": "DAFFECEC",
+     "sizeBytes": 16777216,
+     "revision": 1,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2004,
+   "color": "#6A8F45",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20LeafGreen%20Version%20%28USA%2C%20Europe%29.png",
+   "coverLocal": "assets/covers/pokemon-leafgreen.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Pokemon%20-%20LeafGreen%20Version%20%28USA%2C%20Europe%29.png"
+  },
+  {
+   "id": "pokemon-emerald",
+   "title": "Pokémon Emerald Version",
+   "titleDe": "Pokémon Smaragd-Edition",
+   "system": "gba",
+   "generation": 3,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - Emerald Version (USA, Europe)",
+   "serial": "BPEE",
+   "crc32": [
+    "1F1C08FB"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Emerald Version (USA, Europe)",
+     "crc32": "1F1C08FB",
+     "sizeBytes": 16777216,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2005,
+   "color": "#3C7D5E",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Emerald%20Version%20%28USA%2C%20Europe%29.png",
+   "coverLocal": "assets/covers/pokemon-emerald.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Pokemon%20-%20Emerald%20Version%20%28USA%2C%20Europe%29.png"
+  },
+  {
+   "id": "pokemon-ruby-de",
+   "title": "Pokémon Ruby Version",
+   "titleDe": "Pokémon Rubin-Edition",
+   "system": "gba",
+   "generation": 3,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Rubin-Edition (Germany)",
+   "serial": "AXVD",
+   "crc32": [
+    "15E1E280",
+    "CAE89464"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Rubin-Edition (Germany)",
+     "crc32": "15E1E280",
+     "sizeBytes": 16777216,
+     "revision": 0,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pokemon - Rubin-Edition (Germany) (Rev 1)",
+     "crc32": "CAE89464",
+     "sizeBytes": 16777216,
+     "revision": 1,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2003,
+   "color": "#9E3B4A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Rubin-Edition%20%28Germany%29.png",
+   "coverLocal": "assets/covers/pokemon-ruby-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Pokemon%20-%20Rubin-Edition%20%28Germany%29.png",
+   "variantOf": "pokemon-ruby"
+  },
+  {
+   "id": "pokemon-sapphire-de",
+   "title": "Pokémon Sapphire Version",
+   "titleDe": "Pokémon Saphir-Edition",
+   "system": "gba",
+   "generation": 3,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Saphir-Edition (Germany)",
+   "serial": "AXPD",
+   "crc32": [
+    "6FCD7A98",
+    "B0C40C7C"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Saphir-Edition (Germany)",
+     "crc32": "6FCD7A98",
+     "sizeBytes": 16777216,
+     "revision": 0,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pokemon - Saphir-Edition (Germany) (Rev 1)",
+     "crc32": "B0C40C7C",
+     "sizeBytes": 16777216,
+     "revision": 1,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2003,
+   "color": "#34558B",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Saphir-Edition%20%28Germany%29.png",
+   "coverLocal": "assets/covers/pokemon-sapphire-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Pokemon%20-%20Saphir-Edition%20%28Germany%29.png",
+   "variantOf": "pokemon-sapphire"
+  },
+  {
+   "id": "pokemon-firered-de",
+   "title": "Pokémon FireRed Version",
+   "titleDe": "Pokémon Feuerrote Edition",
+   "system": "gba",
+   "generation": 3,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Feuerrote Edition (Germany)",
+   "serial": "BPRD",
+   "crc32": [
+    "1A81EEDF"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Feuerrote Edition (Germany)",
+     "crc32": "1A81EEDF",
+     "sizeBytes": 16777216,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2004,
+   "color": "#B4553A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Feuerrote%20Edition%20%28Germany%29.png",
+   "coverLocal": "assets/covers/pokemon-firered-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Pokemon%20-%20Feuerrote%20Edition%20%28Germany%29.png",
+   "variantOf": "pokemon-firered"
+  },
+  {
+   "id": "pokemon-leafgreen-de",
+   "title": "Pokémon LeafGreen Version",
+   "titleDe": "Pokémon Blattgrüne Edition",
+   "system": "gba",
+   "generation": 3,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Blattgruene Edition (Germany)",
+   "serial": "BPGD",
+   "crc32": [
+    "D12F1FDD"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Blattgruene Edition (Germany)",
+     "crc32": "D12F1FDD",
+     "sizeBytes": 16777216,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2004,
+   "color": "#6A8F45",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Blattgruene%20Edition%20%28Germany%29.png",
+   "coverLocal": "assets/covers/pokemon-leafgreen-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Pokemon%20-%20Blattgruene%20Edition%20%28Germany%29.png",
+   "variantOf": "pokemon-leafgreen"
+  },
+  {
+   "id": "pokemon-emerald-de",
+   "title": "Pokémon Emerald Version",
+   "titleDe": "Pokémon Smaragd-Edition",
+   "system": "gba",
+   "generation": 3,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Smaragd-Edition (Germany)",
+   "serial": "BPED",
+   "crc32": [
+    "34C9DF89"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Smaragd-Edition (Germany)",
+     "crc32": "34C9DF89",
+     "sizeBytes": 16777216,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2005,
+   "color": "#3C7D5E",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Smaragd-Edition%20%28Germany%29.png",
+   "coverLocal": "assets/covers/pokemon-emerald-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Pokemon%20-%20Smaragd-Edition%20%28Germany%29.png",
+   "variantOf": "pokemon-emerald"
+  },
+  {
+   "id": "pokemon-diamond",
+   "title": "Pokémon Diamond Version",
+   "titleDe": "Pokémon Diamant-Edition",
+   "system": "nds",
+   "generation": 4,
+   "region": "USA",
+   "noIntroName": "Pokemon - Diamond Version (USA) (Rev 5)",
+   "serial": "ADAE",
+   "crc32": [
+    "84427823"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Diamond Version (USA) (Rev 5)",
+     "crc32": "84427823",
+     "sizeBytes": 67108864,
+     "revision": 5,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2007,
+   "color": "#5A7FA8",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Diamond%20Version%20%28USA%29%20%28Rev%205%29.png",
+   "coverLocal": "assets/covers/pokemon-diamond.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Diamond%20Version%20%28USA%29%20%28Rev%205%29.png"
+  },
+  {
+   "id": "pokemon-pearl",
+   "title": "Pokémon Pearl Version",
+   "titleDe": "Pokémon Perl-Edition",
+   "system": "nds",
+   "generation": 4,
+   "region": "USA",
+   "noIntroName": "Pokemon - Pearl Version (USA) (Rev 5)",
+   "serial": "APAE",
+   "crc32": [
+    "E2D87EBF"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Pearl Version (USA) (Rev 5)",
+     "crc32": "E2D87EBF",
+     "sizeBytes": 67108864,
+     "revision": 5,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2007,
+   "color": "#B07F92",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Pearl%20Version%20%28USA%29%20%28Rev%205%29.png",
+   "coverLocal": "assets/covers/pokemon-pearl.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Pearl%20Version%20%28USA%29%20%28Rev%205%29.png"
+  },
+  {
+   "id": "pokemon-platinum",
+   "title": "Pokémon Platinum Version",
+   "titleDe": "Pokémon Platin-Edition",
+   "system": "nds",
+   "generation": 4,
+   "region": "USA",
+   "noIntroName": "Pokemon - Platinum Version (USA)",
+   "serial": "CPUE",
+   "crc32": [
+    "9253921D",
+    "69D628E8"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Platinum Version (USA)",
+     "crc32": "9253921D",
+     "sizeBytes": 134217728,
+     "revision": 0,
+     "uprSupported": true
+    },
+    {
+     "noIntroName": "Pokemon - Platinum Version (USA) (Rev 1)",
+     "crc32": "69D628E8",
+     "sizeBytes": 134217728,
+     "revision": 1,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2009,
+   "color": "#6E6A75",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Platinum%20Version%20%28USA%29.png",
+   "coverLocal": "assets/covers/pokemon-platinum.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Platinum%20Version%20%28USA%29.png"
+  },
+  {
+   "id": "pokemon-heartgold",
+   "title": "Pokémon HeartGold Version",
+   "titleDe": "Pokémon Goldene Edition HeartGold",
+   "system": "nds",
+   "generation": 4,
+   "region": "USA",
+   "noIntroName": "Pokemon - HeartGold Version (USA)",
+   "serial": "IPKE",
+   "crc32": [
+    "C180A0E9"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - HeartGold Version (USA)",
+     "crc32": "C180A0E9",
+     "sizeBytes": 134217728,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2010,
+   "color": "#B89A4A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20HeartGold%20Version%20%28USA%29.png",
+   "coverLocal": "assets/covers/pokemon-heartgold.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20HeartGold%20Version%20%28USA%29.png"
+  },
+  {
+   "id": "pokemon-soulsilver",
+   "title": "Pokémon SoulSilver Version",
+   "titleDe": "Pokémon Silberne Edition SoulSilver",
+   "system": "nds",
+   "generation": 4,
+   "region": "USA, Australia",
+   "noIntroName": "Pokemon - SoulSilver Version (USA, Australia)",
+   "serial": "IPGE",
+   "crc32": [
+    "D8EA6090"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - SoulSilver Version (USA, Australia)",
+     "crc32": "D8EA6090",
+     "sizeBytes": 134217728,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2010,
+   "color": "#8A95A3",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20SoulSilver%20Version%20%28USA%2C%20Australia%29.png",
+   "coverLocal": "assets/covers/pokemon-soulsilver.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20SoulSilver%20Version%20%28USA%2C%20Australia%29.png"
+  },
+  {
+   "id": "pokemon-diamond-eu",
+   "title": "Pokémon Diamond Version",
+   "titleDe": "Pokémon Diamant-Edition",
+   "system": "nds",
+   "generation": 4,
+   "region": "Europe",
+   "noIntroName": "Pokemon - Diamond Version (Europe) (Rev 5)",
+   "serial": "ADAE",
+   "crc32": [
+    "DCF7050B"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Diamond Version (Europe) (Rev 5)",
+     "crc32": "DCF7050B",
+     "sizeBytes": 67108864,
+     "revision": 5,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2007,
+   "color": "#5A7FA8",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Diamond%20Version%20%28Europe%29%20%28Rev%205%29.png",
+   "coverLocal": "assets/covers/pokemon-diamond-eu.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Diamond%20Version%20%28Europe%29%20%28Rev%205%29.png",
+   "variantOf": "pokemon-diamond"
+  },
+  {
+   "id": "pokemon-pearl-eu",
+   "title": "Pokémon Pearl Version",
+   "titleDe": "Pokémon Perl-Edition",
+   "system": "nds",
+   "generation": 4,
+   "region": "Europe",
+   "noIntroName": "Pokemon - Pearl Version (Europe) (Rev 5)",
+   "serial": "APAE",
+   "crc32": [
+    "BA6D0397"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Pearl Version (Europe) (Rev 5)",
+     "crc32": "BA6D0397",
+     "sizeBytes": 67108864,
+     "revision": 5,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2007,
+   "color": "#B07F92",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Pearl%20Version%20%28Europe%29%20%28Rev%205%29.png",
+   "coverLocal": "assets/covers/pokemon-pearl-eu.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Pearl%20Version%20%28Europe%29%20%28Rev%205%29.png",
+   "variantOf": "pokemon-pearl"
+  },
+  {
+   "id": "pokemon-platinum-eu",
+   "title": "Pokémon Platinum Version",
+   "titleDe": "Pokémon Platin-Edition",
+   "system": "nds",
+   "generation": 4,
+   "region": "Europe",
+   "noIntroName": "Pokemon - Platinum Version (Europe)",
+   "serial": "CPUE",
+   "crc32": [
+    "71ACA63A"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Platinum Version (Europe)",
+     "crc32": "71ACA63A",
+     "sizeBytes": 134217728,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2009,
+   "color": "#6E6A75",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Platinum%20Version%20%28Europe%29.png",
+   "coverLocal": "assets/covers/pokemon-platinum-eu.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Platinum%20Version%20%28Europe%29.png",
+   "variantOf": "pokemon-platinum"
+  },
+  {
+   "id": "pokemon-heartgold-eu",
+   "title": "Pokémon HeartGold Version",
+   "titleDe": "Pokémon Goldene Edition HeartGold",
+   "system": "nds",
+   "generation": 4,
+   "region": "Europe",
+   "noIntroName": "Pokemon - HeartGold Version (Europe)",
+   "serial": "IPKE",
+   "crc32": [
+    "B64A5EFB"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - HeartGold Version (Europe)",
+     "crc32": "B64A5EFB",
+     "sizeBytes": 134217728,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2010,
+   "color": "#B89A4A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20HeartGold%20Version%20%28Europe%29.png",
+   "coverLocal": "assets/covers/pokemon-heartgold-eu.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20HeartGold%20Version%20%28Europe%29.png",
+   "variantOf": "pokemon-heartgold"
+  },
+  {
+   "id": "pokemon-soulsilver-eu",
+   "title": "Pokémon SoulSilver Version",
+   "titleDe": "Pokémon Silberne Edition SoulSilver",
+   "system": "nds",
+   "generation": 4,
+   "region": "Europe",
+   "noIntroName": "Pokemon - SoulSilver Version (Europe)",
+   "serial": "IPGE",
+   "crc32": [
+    "968CDE08"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - SoulSilver Version (Europe)",
+     "crc32": "968CDE08",
+     "sizeBytes": 134217728,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2010,
+   "color": "#8A95A3",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20SoulSilver%20Version%20%28Europe%29.png",
+   "coverLocal": "assets/covers/pokemon-soulsilver-eu.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20SoulSilver%20Version%20%28Europe%29.png",
+   "variantOf": "pokemon-soulsilver"
+  },
+  {
+   "id": "pokemon-diamond-de",
+   "title": "Pokémon Diamond Version",
+   "titleDe": "Pokémon Diamant-Edition",
+   "system": "nds",
+   "generation": 4,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Diamant-Edition (Germany) (Rev 5)",
+   "serial": "ADAD",
+   "crc32": [
+    "87CF7B1F"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Diamant-Edition (Germany) (Rev 5)",
+     "crc32": "87CF7B1F",
+     "sizeBytes": 67108864,
+     "revision": 5,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2007,
+   "color": "#5A7FA8",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Diamant-Edition%20%28Germany%29%20%28Rev%205%29.png",
+   "coverLocal": "assets/covers/pokemon-diamond-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Diamant-Edition%20%28Germany%29%20%28Rev%205%29.png",
+   "variantOf": "pokemon-diamond"
+  },
+  {
+   "id": "pokemon-pearl-de",
+   "title": "Pokémon Pearl Version",
+   "titleDe": "Pokémon Perl-Edition",
+   "system": "nds",
+   "generation": 4,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Perl-Edition (Germany) (Rev 5)",
+   "serial": "APAD",
+   "crc32": [
+    "95A4FCAB"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Perl-Edition (Germany) (Rev 5)",
+     "crc32": "95A4FCAB",
+     "sizeBytes": 67108864,
+     "revision": 5,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2007,
+   "color": "#B07F92",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Perl-Edition%20%28Germany%29%20%28Rev%205%29.png",
+   "coverLocal": "assets/covers/pokemon-pearl-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Perl-Edition%20%28Germany%29%20%28Rev%205%29.png",
+   "variantOf": "pokemon-pearl"
+  },
+  {
+   "id": "pokemon-platinum-de",
+   "title": "Pokémon Platinum Version",
+   "titleDe": "Pokémon Platin-Edition",
+   "system": "nds",
+   "generation": 4,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Platin-Edition (Germany)",
+   "serial": "CPUD",
+   "crc32": [
+    "37E9D9E5"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Platin-Edition (Germany)",
+     "crc32": "37E9D9E5",
+     "sizeBytes": 134217728,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2009,
+   "color": "#6E6A75",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Platin-Edition%20%28Germany%29.png",
+   "coverLocal": "assets/covers/pokemon-platinum-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Platin-Edition%20%28Germany%29.png",
+   "variantOf": "pokemon-platinum"
+  },
+  {
+   "id": "pokemon-heartgold-de",
+   "title": "Pokémon HeartGold Version",
+   "titleDe": "Pokémon Goldene Edition HeartGold",
+   "system": "nds",
+   "generation": 4,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Goldene Edition HeartGold (Germany)",
+   "serial": "IPKD",
+   "crc32": [
+    "0A994C0C"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Goldene Edition HeartGold (Germany)",
+     "crc32": "0A994C0C",
+     "sizeBytes": 134217728,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2010,
+   "color": "#B89A4A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Goldene%20Edition%20HeartGold%20%28Germany%29.png",
+   "coverLocal": "assets/covers/pokemon-heartgold-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Goldene%20Edition%20HeartGold%20%28Germany%29.png",
+   "variantOf": "pokemon-heartgold"
+  },
+  {
+   "id": "pokemon-soulsilver-de",
+   "title": "Pokémon SoulSilver Version",
+   "titleDe": "Pokémon Silberne Edition SoulSilver",
+   "system": "nds",
+   "generation": 4,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Silberne Edition SoulSilver (Germany)",
+   "serial": "IPGD",
+   "crc32": [
+    "94E4A5B5"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Silberne Edition SoulSilver (Germany)",
+     "crc32": "94E4A5B5",
+     "sizeBytes": 134217728,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2010,
+   "color": "#8A95A3",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Silberne%20Edition%20SoulSilver%20%28Germany%29.png",
+   "coverLocal": "assets/covers/pokemon-soulsilver-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Silberne%20Edition%20SoulSilver%20%28Germany%29.png",
+   "variantOf": "pokemon-soulsilver"
+  },
+  {
+   "id": "pokemon-black",
+   "title": "Pokémon Black Version",
+   "titleDe": "Pokémon Schwarze Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - Black Version (USA, Europe) (NDSi Enhanced)",
+   "serial": "IRBO",
+   "crc32": [
+    "4F6E5580"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Black Version (USA, Europe) (NDSi Enhanced)",
+     "crc32": "4F6E5580",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#3A3A3E",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Black%20Version%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-black.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Black%20Version%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png"
+  },
+  {
+   "id": "pokemon-white",
+   "title": "Pokémon White Version",
+   "titleDe": "Pokémon Weiße Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - White Version (USA, Europe) (NDSi Enhanced)",
+   "serial": "IRAO",
+   "crc32": [
+    "B552501C"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - White Version (USA, Europe) (NDSi Enhanced)",
+     "crc32": "B552501C",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#B5B2AA",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20White%20Version%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-white.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20White%20Version%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png"
+  },
+  {
+   "id": "pokemon-black-2",
+   "title": "Pokémon Black Version 2",
+   "titleDe": "Pokémon Schwarze Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - Black Version 2 (USA, Europe) (NDSi Enhanced)",
+   "serial": "IREO",
+   "crc32": [
+    "D4427FD1"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Black Version 2 (USA, Europe) (NDSi Enhanced)",
+     "crc32": "D4427FD1",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#34404A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Black%20Version%202%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-black-2.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Black%20Version%202%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png"
+  },
+  {
+   "id": "pokemon-white-2",
+   "title": "Pokémon White Version 2",
+   "titleDe": "Pokémon Weiße Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "USA, Europe",
+   "noIntroName": "Pokemon - White Version 2 (USA, Europe) (NDSi Enhanced)",
+   "serial": "IRDO",
+   "crc32": [
+    "777EB04F"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - White Version 2 (USA, Europe) (NDSi Enhanced)",
+     "crc32": "777EB04F",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#A9A397",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20White%20Version%202%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-white-2.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20White%20Version%202%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png"
+  },
+  {
+   "id": "pokemon-black-de",
+   "title": "Pokémon Black Version",
+   "titleDe": "Pokémon Schwarze Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Schwarze Edition (Germany) (NDSi Enhanced)",
+   "serial": "IRBD",
+   "crc32": [
+    "EE469543"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Schwarze Edition (Germany) (NDSi Enhanced)",
+     "crc32": "EE469543",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#3A3A3E",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Schwarze%20Edition%20%28Germany%29%20%28NDSi%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-black-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Schwarze%20Edition%20%28Germany%29%20%28NDSi%20Enhanced%29.png",
+   "variantOf": "pokemon-black"
+  },
+  {
+   "id": "pokemon-white-de",
+   "title": "Pokémon White Version",
+   "titleDe": "Pokémon Weiße Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Weisse Edition (Germany) (NDSi Enhanced)",
+   "serial": "IRAD",
+   "crc32": [
+    "95CF004D"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Weisse Edition (Germany) (NDSi Enhanced)",
+     "crc32": "95CF004D",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#B5B2AA",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Weisse%20Edition%20%28Germany%29%20%28NDSi%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-white-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Weisse%20Edition%20%28Germany%29%20%28NDSi%20Enhanced%29.png",
+   "variantOf": "pokemon-white"
+  },
+  {
+   "id": "pokemon-black-2-de",
+   "title": "Pokémon Black Version 2",
+   "titleDe": "Pokémon Schwarze Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Schwarze Edition 2 (Germany) (NDSi Enhanced)",
+   "serial": "IRED",
+   "crc32": [
+    "FA496FD0"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Schwarze Edition 2 (Germany) (NDSi Enhanced)",
+     "crc32": "FA496FD0",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#34404A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Schwarze%20Edition%202%20%28Germany%29%20%28NDSi%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-black-2-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Schwarze%20Edition%202%20%28Germany%29%20%28NDSi%20Enhanced%29.png",
+   "variantOf": "pokemon-black-2"
+  },
+  {
+   "id": "pokemon-white-2-de",
+   "title": "Pokémon White Version 2",
+   "titleDe": "Pokémon Weiße Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "Germany",
+   "noIntroName": "Pokemon - Weisse Edition 2 (Germany) (NDSi Enhanced)",
+   "serial": "IRDD",
+   "crc32": [
+    "7BB14936"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Weisse Edition 2 (Germany) (NDSi Enhanced)",
+     "crc32": "7BB14936",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#A9A397",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Weisse%20Edition%202%20%28Germany%29%20%28NDSi%20Enhanced%29.png",
+   "coverLocal": "assets/covers/pokemon-white-2-de.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Weisse%20Edition%202%20%28Germany%29%20%28NDSi%20Enhanced%29.png",
+   "variantOf": "pokemon-white-2"
+  },
+  {
+   "id": "pokemon-black-fr",
+   "title": "Pokémon Black Version",
+   "titleDe": "Pokémon Schwarze Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "France",
+   "noIntroName": "Pokemon - Version Noire (France) (NDSi Enhanced)",
+   "serial": "IRBF",
+   "crc32": [
+    "308F9D56"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Version Noire (France) (NDSi Enhanced)",
+     "crc32": "308F9D56",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#3A3A3E",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Version%20Noire%20(France)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-black-fr.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Version%20Noire%20(France)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-black"
+  },
+  {
+   "id": "pokemon-white-fr",
+   "title": "Pokémon White Version",
+   "titleDe": "Pokémon Weiße Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "France",
+   "noIntroName": "Pokemon - Version Blanche (France) (NDSi Enhanced)",
+   "serial": "IRAF",
+   "crc32": [
+    "8B4CBA44"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Version Blanche (France) (NDSi Enhanced)",
+     "crc32": "8B4CBA44",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#B5B2AA",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Version%20Blanche%20(France)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-white-fr.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Version%20Blanche%20(France)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-white"
+  },
+  {
+   "id": "pokemon-black-2-fr",
+   "title": "Pokémon Black Version 2",
+   "titleDe": "Pokémon Schwarze Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "France",
+   "noIntroName": "Pokemon - Version Noire 2 (France) (NDSi Enhanced)",
+   "serial": "IREF",
+   "crc32": [
+    "99AFB52F"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Version Noire 2 (France) (NDSi Enhanced)",
+     "crc32": "99AFB52F",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#34404A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Version%20Noire%202%20(France)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-black-2-fr.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Version%20Noire%202%20(France)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-black-2"
+  },
+  {
+   "id": "pokemon-white-2-fr",
+   "title": "Pokémon White Version 2",
+   "titleDe": "Pokémon Weiße Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "France",
+   "noIntroName": "Pokemon - Version Blanche 2 (France) (NDSi Enhanced)",
+   "serial": "IRDF",
+   "crc32": [
+    "27F31411"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Version Blanche 2 (France) (NDSi Enhanced)",
+     "crc32": "27F31411",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#A9A397",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Version%20Blanche%202%20(France)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-white-2-fr.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Version%20Blanche%202%20(France)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-white-2"
+  },
+  {
+   "id": "pokemon-black-es",
+   "title": "Pokémon Black Version",
+   "titleDe": "Pokémon Schwarze Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "Spain",
+   "noIntroName": "Pokemon - Edicion Negra (Spain) (NDSi Enhanced)",
+   "serial": "IRBS",
+   "crc32": [
+    "2CA88FAA"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Edicion Negra (Spain) (NDSi Enhanced)",
+     "crc32": "2CA88FAA",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#3A3A3E",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Edicion%20Negra%20(Spain)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-black-es.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Edicion%20Negra%20(Spain)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-black"
+  },
+  {
+   "id": "pokemon-white-es",
+   "title": "Pokémon White Version",
+   "titleDe": "Pokémon Weiße Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "Spain",
+   "noIntroName": "Pokemon - Edicion Blanca (Spain) (NDSi Enhanced)",
+   "serial": "IRAS",
+   "crc32": [
+    "32657121"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Edicion Blanca (Spain) (NDSi Enhanced)",
+     "crc32": "32657121",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#B5B2AA",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Edicion%20Blanca%20(Spain)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-white-es.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Edicion%20Blanca%20(Spain)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-white"
+  },
+  {
+   "id": "pokemon-black-2-es",
+   "title": "Pokémon Black Version 2",
+   "titleDe": "Pokémon Schwarze Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "Spain",
+   "noIntroName": "Pokemon - Edicion Negra 2 (Spain) (NDSi Enhanced)",
+   "serial": "IRES",
+   "crc32": [
+    "06CE7DD3"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Edicion Negra 2 (Spain) (NDSi Enhanced)",
+     "crc32": "06CE7DD3",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#34404A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Edicion%20Negra%202%20(Spain)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-black-2-es.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Edicion%20Negra%202%20(Spain)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-black-2"
+  },
+  {
+   "id": "pokemon-white-2-es",
+   "title": "Pokémon White Version 2",
+   "titleDe": "Pokémon Weiße Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "Spain",
+   "noIntroName": "Pokemon - Edicion Blanca 2 (Spain) (NDSi Enhanced)",
+   "serial": "IRDS",
+   "crc32": [
+    "EA70C572"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Edicion Blanca 2 (Spain) (NDSi Enhanced)",
+     "crc32": "EA70C572",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#A9A397",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Edicion%20Blanca%202%20(Spain)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-white-2-es.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Edicion%20Blanca%202%20(Spain)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-white-2"
+  },
+  {
+   "id": "pokemon-black-it",
+   "title": "Pokémon Black Version",
+   "titleDe": "Pokémon Schwarze Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "Italy",
+   "noIntroName": "Pokemon - Versione Nera (Italy) (NDSi Enhanced)",
+   "serial": "IRBI",
+   "crc32": [
+    "732BC6DC"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Versione Nera (Italy) (NDSi Enhanced)",
+     "crc32": "732BC6DC",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#3A3A3E",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Versione%20Nera%20(Italy)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-black-it.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Versione%20Nera%20(Italy)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-black"
+  },
+  {
+   "id": "pokemon-white-it",
+   "title": "Pokémon White Version",
+   "titleDe": "Pokémon Weiße Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "Italy",
+   "noIntroName": "Pokemon - Versione Bianca (Italy) (NDSi Enhanced)",
+   "serial": "IRAI",
+   "crc32": [
+    "2F025937"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Versione Bianca (Italy) (NDSi Enhanced)",
+     "crc32": "2F025937",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#B5B2AA",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Versione%20Bianca%20(Italy)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-white-it.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Versione%20Bianca%20(Italy)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-white"
+  },
+  {
+   "id": "pokemon-black-2-it",
+   "title": "Pokémon Black Version 2",
+   "titleDe": "Pokémon Schwarze Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "Italy",
+   "noIntroName": "Pokemon - Versione Nera 2 (Italy) (NDSi Enhanced)",
+   "serial": "IREI",
+   "crc32": [
+    "91E863E7"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Versione Nera 2 (Italy) (NDSi Enhanced)",
+     "crc32": "91E863E7",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#34404A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Versione%20Nera%202%20(Italy)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-black-2-it.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Versione%20Nera%202%20(Italy)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-black-2"
+  },
+  {
+   "id": "pokemon-white-2-it",
+   "title": "Pokémon White Version 2",
+   "titleDe": "Pokémon Weiße Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "Italy",
+   "noIntroName": "Pokemon - Versione Bianca 2 (Italy) (NDSi Enhanced)",
+   "serial": "IRDI",
+   "crc32": [
+    "4D4433D9"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pokemon - Versione Bianca 2 (Italy) (NDSi Enhanced)",
+     "crc32": "4D4433D9",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#A9A397",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Versione%20Bianca%202%20(Italy)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-white-2-it.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pokemon%20-%20Versione%20Bianca%202%20(Italy)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-white-2"
+  },
+  {
+   "id": "pokemon-black-jp",
+   "title": "Pokémon Black Version",
+   "titleDe": "Pokémon Schwarze Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "Japan",
+   "noIntroName": "Pocket Monsters - Black (Japan) (NDSi Enhanced)",
+   "serial": "IRBJ",
+   "crc32": [
+    "33AF46D5"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pocket Monsters - Black (Japan) (NDSi Enhanced)",
+     "crc32": "33AF46D5",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2010,
+   "color": "#3A3A3E",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pocket%20Monsters%20-%20Black%20(Japan)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-black-jp.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pocket%20Monsters%20-%20Black%20(Japan)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-black"
+  },
+  {
+   "id": "pokemon-white-jp",
+   "title": "Pokémon White Version",
+   "titleDe": "Pokémon Weiße Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "Japan",
+   "noIntroName": "Pocket Monsters - White (Japan) (NDSi Enhanced)",
+   "serial": "IRAJ",
+   "crc32": [
+    "CAA820CB"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pocket Monsters - White (Japan) (NDSi Enhanced)",
+     "crc32": "CAA820CB",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2010,
+   "color": "#B5B2AA",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pocket%20Monsters%20-%20White%20(Japan)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-white-jp.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pocket%20Monsters%20-%20White%20(Japan)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-white"
+  },
+  {
+   "id": "pokemon-black-2-jp",
+   "title": "Pokémon Black Version 2",
+   "titleDe": "Pokémon Schwarze Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "Japan",
+   "noIntroName": "Pocket Monsters - Black 2 (Japan) (Rev 1) (NDSi Enhanced)",
+   "serial": "IREJ",
+   "crc32": [
+    "29C68B2B"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pocket Monsters - Black 2 (Japan) (Rev 1) (NDSi Enhanced)",
+     "crc32": "29C68B2B",
+     "sizeBytes": 536870912,
+     "revision": 1,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#34404A",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pocket%20Monsters%20-%20Black%202%20(Japan)%20(Rev%201)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-black-2-jp.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pocket%20Monsters%20-%20Black%202%20(Japan)%20(Rev%201)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-black-2"
+  },
+  {
+   "id": "pokemon-white-2-jp",
+   "title": "Pokémon White Version 2",
+   "titleDe": "Pokémon Weiße Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "Japan",
+   "noIntroName": "Pocket Monsters - White 2 (Japan) (Rev 1) (NDSi Enhanced)",
+   "serial": "IRDJ",
+   "crc32": [
+    "A9833314"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pocket Monsters - White 2 (Japan) (Rev 1) (NDSi Enhanced)",
+     "crc32": "A9833314",
+     "sizeBytes": 536870912,
+     "revision": 1,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#A9A397",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pocket%20Monsters%20-%20White%202%20(Japan)%20(Rev%201)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-white-2-jp.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pocket%20Monsters%20-%20White%202%20(Japan)%20(Rev%201)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-white-2"
+  },
+  {
+   "id": "pokemon-black-kr",
+   "title": "Pokémon Black Version",
+   "titleDe": "Pokémon Schwarze Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "Korea",
+   "noIntroName": "Pocket Monsters - Black (Korea) (NDSi Enhanced)",
+   "serial": "IRBK",
+   "crc32": [
+    "523E8A13"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pocket Monsters - Black (Korea) (NDSi Enhanced)",
+     "crc32": "523E8A13",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#3A3A3E",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pocket%20Monsters%20-%20Black%20(Korea)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-black-kr.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pocket%20Monsters%20-%20Black%20(Korea)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-black"
+  },
+  {
+   "id": "pokemon-white-kr",
+   "title": "Pokémon White Version",
+   "titleDe": "Pokémon Weiße Edition",
+   "system": "nds",
+   "generation": 5,
+   "region": "Korea",
+   "noIntroName": "Pocket Monsters - White (Korea) (NDSi Enhanced)",
+   "serial": "IRAK",
+   "crc32": [
+    "672539F1"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pocket Monsters - White (Korea) (NDSi Enhanced)",
+     "crc32": "672539F1",
+     "sizeBytes": 268435456,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2011,
+   "color": "#B5B2AA",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pocket%20Monsters%20-%20White%20(Korea)%20(NDSi%20Enhanced).png",
+   "coverLocal": "assets/covers/pokemon-white-kr.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Pocket%20Monsters%20-%20White%20(Korea)%20(NDSi%20Enhanced).png",
+   "variantOf": "pokemon-white"
+  },
+  {
+   "id": "pokemon-black-2-kr",
+   "title": "Pokémon Black Version 2",
+   "titleDe": "Pokémon Schwarze Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "Korea",
+   "noIntroName": "Pocket Monsters - Black 2 (Korea) (NDSi Enhanced)",
+   "serial": "IREK",
+   "crc32": [
+    "9928FD8D"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pocket Monsters - Black 2 (Korea) (NDSi Enhanced)",
+     "crc32": "9928FD8D",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#34404A",
+   "uprSupported": true,
+   "cover": null,
+   "coverLocal": null,
+   "titleScreen": null,
+   "variantOf": "pokemon-black-2"
+  },
+  {
+   "id": "pokemon-white-2-kr",
+   "title": "Pokémon White Version 2",
+   "titleDe": "Pokémon Weiße Edition 2",
+   "system": "nds",
+   "generation": 5,
+   "region": "Korea",
+   "noIntroName": "Pocket Monsters - White 2 (Korea) (NDSi Enhanced)",
+   "serial": "IRDK",
+   "crc32": [
+    "D3E316EF"
+   ],
+   "dumps": [
+    {
+     "noIntroName": "Pocket Monsters - White 2 (Korea) (NDSi Enhanced)",
+     "crc32": "D3E316EF",
+     "sizeBytes": 536870912,
+     "revision": 0,
+     "uprSupported": true
+    }
+   ],
+   "releaseYear": 2012,
+   "color": "#A9A397",
+   "uprSupported": true,
+   "cover": null,
+   "coverLocal": null,
+   "titleScreen": null,
+   "variantOf": "pokemon-white-2"
+  },
+  {
+   "id": "pokemon-x",
+   "title": "Pokémon X",
+   "titleDe": "Pokémon X",
+   "system": "3ds",
+   "generation": 6,
+   "region": "World",
+   "noIntroName": "Pokemon X (USA) (En,Ja,Fr,De,Es,It,Ko)",
+   "serial": "EKJA",
+   "titleIds": [
+    "0004000000055D00"
+   ],
+   "releaseYear": 2013,
+   "color": "#1F5DA8",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Pokemon%20X%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%29.png",
+   "coverLocal": "assets/covers/pokemon-x.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Titles/Pokemon%20X%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%29.png"
+  },
+  {
+   "id": "pokemon-y",
+   "title": "Pokémon Y",
+   "titleDe": "Pokémon Y",
+   "system": "3ds",
+   "generation": 6,
+   "region": "World",
+   "noIntroName": "Pokemon Y (USA) (En,Ja,Fr,De,Es,It,Ko)",
+   "serial": "EK2A",
+   "titleIds": [
+    "0004000000055E00"
+   ],
+   "releaseYear": 2013,
+   "color": "#B5122B",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Pokemon%20Y%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%29.png",
+   "coverLocal": "assets/covers/pokemon-y.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Titles/Pokemon%20Y%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%29.png"
+  },
+  {
+   "id": "pokemon-omega-ruby",
+   "title": "Pokémon Omega Ruby",
+   "titleDe": "Pokémon Omega Rubin",
+   "system": "3ds",
+   "generation": 6,
+   "region": "World",
+   "noIntroName": "Pokemon Omega Ruby (USA) (En,Ja,Fr,De,Es,It,Ko)",
+   "serial": "ECRA",
+   "productCode": "ECRP",
+   "titleIds": [
+    "000400000011C400"
+   ],
+   "releaseYear": 2014,
+   "color": "#A3172B",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Pokemon%20Omega%20Ruby%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%29.png",
+   "coverLocal": "assets/covers/pokemon-omega-ruby.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Titles/Pokemon%20Omega%20Ruby%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%29.png"
+  },
+  {
+   "id": "pokemon-alpha-sapphire",
+   "title": "Pokémon Alpha Sapphire",
+   "titleDe": "Pokémon Alpha Saphir",
+   "system": "3ds",
+   "generation": 6,
+   "region": "World",
+   "noIntroName": "Pokemon Alpha Sapphire (USA) (En,Ja,Fr,De,Es,It,Ko)",
+   "serial": "ECLA",
+   "titleIds": [
+    "000400000011C500"
+   ],
+   "releaseYear": 2014,
+   "color": "#1D4E9E",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Pokemon%20Alpha%20Sapphire%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%29.png",
+   "coverLocal": "assets/covers/pokemon-alpha-sapphire.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Titles/Pokemon%20Alpha%20Sapphire%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%29.png"
+  },
+  {
+   "id": "pokemon-sun",
+   "title": "Pokémon Sun",
+   "titleDe": "Pokémon Sonne",
+   "system": "3ds",
+   "generation": 7,
+   "region": "World",
+   "noIntroName": "Pokemon Sun (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+   "serial": "BNDA",
+   "titleIds": [
+    "0004000000164800"
+   ],
+   "releaseYear": 2016,
+   "color": "#E8901B",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Pokemon%20Sun%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.png",
+   "coverLocal": "assets/covers/pokemon-sun.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Titles/Pokemon%20Sun%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.png"
+  },
+  {
+   "id": "pokemon-moon",
+   "title": "Pokémon Moon",
+   "titleDe": "Pokémon Mond",
+   "system": "3ds",
+   "generation": 7,
+   "region": "World",
+   "noIntroName": "Pokemon Moon (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+   "serial": "BNEA",
+   "titleIds": [
+    "0004000000175E00"
+   ],
+   "releaseYear": 2016,
+   "color": "#4A3B8F",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Pokemon%20Moon%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.png",
+   "coverLocal": "assets/covers/pokemon-moon.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Titles/Pokemon%20Moon%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.png"
+  },
+  {
+   "id": "pokemon-ultra-sun",
+   "title": "Pokémon Ultra Sun",
+   "titleDe": "Pokémon Ultrasonne",
+   "system": "3ds",
+   "generation": 7,
+   "region": "World",
+   "noIntroName": "Pokemon Ultra Sun (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+   "serial": "A2AA",
+   "titleIds": [
+    "00040000001B5000"
+   ],
+   "releaseYear": 2017,
+   "color": "#DD6418",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Pokemon%20Ultra%20Sun%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.png",
+   "coverLocal": "assets/covers/pokemon-ultra-sun.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Titles/Pokemon%20Ultra%20Sun%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.png"
+  },
+  {
+   "id": "pokemon-ultra-moon",
+   "title": "Pokémon Ultra Moon",
+   "titleDe": "Pokémon Ultramond",
+   "system": "3ds",
+   "generation": 7,
+   "region": "World",
+   "noIntroName": "Pokemon Ultra Moon (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+   "serial": "A2BA",
+   "titleIds": [
+    "00040000001B5100"
+   ],
+   "releaseYear": 2017,
+   "color": "#5E2A8C",
+   "uprSupported": true,
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Pokemon%20Ultra%20Moon%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.png",
+   "coverLocal": "assets/covers/pokemon-ultra-moon.png",
+   "titleScreen": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Titles/Pokemon%20Ultra%20Moon%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.png"
+  }
+ ],
+ "hacks": [
+  {
+   "id": "radical-red",
+   "name": "Pokémon Radical Red",
+   "author": "soupercell (with koala4)",
+   "baseGameId": "pokemon-firered",
+   "baseCrc32": "DD88761C",
+   "system": "gba",
+   "patchFormat": "ups",
+   "latestVersion": "4.1",
+   "descriptionEn": "A higher-difficulty FireRed remake built on the Complete FireRed Upgrade engine, with Pokémon up to Gen 9, modern mechanics and Mega Evolution.",
+   "descriptionDe": "Ein FireRed-Remake mit erhöhtem Schwierigkeitsgrad auf Basis der Complete FireRed Upgrade Engine, mit Pokémon bis Gen 9, modernen Mechaniken und Mega-Entwicklungen.",
+   "features": [
+    "All Gens 1–9",
+    "Fairy type",
+    "Physical/Special split",
+    "Mega Evolution",
+    "Hard mode",
+    "Minimal grinding option"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "CFRU/DPE-expanded ROM (new species tables, engine); UPR ZX cannot randomize it.",
+   "color": "#9C3B32",
+   "live": "partial",
+   "liveNote": "cfru",
+   "notes": "Thread title states version 4.1 (first post last edited 2024-03-22). Patch must be applied to FireRed USA 1.0 (not Rev 1). Checked in souldew with a pre-patched 4.1 ROM (CRC32 FBA55DD8): team, place and battles read live.",
+   "romCrc32": [
+    "FBA55DD8"
+   ]
+  },
+  {
+   "id": "unbound",
+   "name": "Pokémon Unbound",
+   "author": "Skeli",
+   "baseGameId": "pokemon-firered",
+   "baseCrc32": "DD88761C",
+   "system": "gba",
+   "patchFormat": "ups",
+   "latestVersion": "2.1.1.1",
+   "descriptionEn": "A complete FireRed-based adventure in the new Borrius region with a new story, modern mechanics and several difficulty settings.",
+   "descriptionDe": "Ein vollständiges Abenteuer auf FireRed-Basis in der neuen Region Borrius mit eigener Story, modernen Mechaniken und mehreren Schwierigkeitsstufen.",
+   "features": [
+    "New region",
+    "All Gens 1–8",
+    "Fairy type",
+    "Physical/Special split",
+    "Difficulty settings",
+    "Mega Evolution"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "CFRU/DPE-expanded ROM; UPR ZX cannot randomize it.",
+   "color": "#3F4E7A",
+   "live": "partial",
+   "liveNote": "cfru",
+   "notes": "Version 2.1.1.1 is the newest listed in the first post (last edited 2025-04-14). The official patch is a UPS patch for FireRed USA 1.0 (result CRC32 4B3D4957); checked in souldew with it: team, place and battles read live.",
+   "romCrc32": [
+    "4B3D4957"
+   ]
+  },
+  {
+   "id": "gaia",
+   "name": "Pokémon Gaia",
+   "author": "Spherical Ice",
+   "baseGameId": "pokemon-firered",
+   "baseCrc32": "DD88761C",
+   "system": "gba",
+   "patchFormat": "ups",
+   "latestVersion": "3.2",
+   "descriptionEn": "A FireRed hack set in the new region of Orbtus with Pokémon up to Generation 6 and a new storyline.",
+   "descriptionDe": "Ein FireRed-Hack in der neuen Region Orbtus mit Pokémon bis Generation 6 und neuer Geschichte.",
+   "features": [
+    "New region",
+    "Gens 1–6",
+    "Fairy type",
+    "Physical/Special split",
+    "Mega Evolution"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "no",
+   "uprNote": "Expanded species/data tables; not supported by UPR ZX.",
+   "color": "#4E7B5A",
+   "notes": "Patch file named pokemon_gaia_v3.2.ups in the official instructions (FireRed USA).",
+   "uncertain": true,
+   "uncertainFields": [
+    "features"
+   ]
+  },
+  {
+   "id": "emerald-kaizo",
+   "name": "Pokémon Emerald Kaizo",
+   "author": "SinisterHoodedFigure",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "ips",
+   "latestVersion": "2.0",
+   "descriptionEn": "An extremely hard version of Emerald inspired by FireRed Omega and Pokémon Stadium, with all 386 Pokémon obtainable and extra post-game events.",
+   "descriptionDe": "Eine extrem schwere Fassung von Smaragd, inspiriert von FireRed Omega und Pokémon Stadium, mit allen 386 Pokémon und zusätzlichen Postgame-Events.",
+   "features": [
+    "Kaizo difficulty",
+    "All 386 Pokémon",
+    "Legendary events",
+    "Gen 3 mechanics"
+   ],
+   "difficulty": "kaizo",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "Binary hack on vanilla Emerald data structures; UPR may load it but hacks are unsupported and untested here.",
+   "color": "#2F5E46",
+   "notes": "Download location taken from the official thread; not re-verified (Cloudflare challenge)."
+  },
+  {
+   "id": "inclement-emerald",
+   "name": "Pokémon Inclement Emerald",
+   "author": "Buffel Saft",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "bps",
+   "latestVersion": "1.13",
+   "descriptionEn": "A decomp-based Emerald difficulty hack with Gen 4–7 moves, abilities and mechanics, level caps and smarter trainers.",
+   "descriptionDe": "Ein Smaragd-Schwierigkeits-Hack auf Decomp-Basis mit Attacken, Fähigkeiten und Mechaniken aus Gen 4–7, Level-Caps und stärkeren Trainern.",
+   "features": [
+    "Level caps",
+    "Fairy type",
+    "Physical/Special split",
+    "Gen 4–7 mechanics",
+    "Rebalanced stats",
+    "3 perfect IVs on encounters"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "Built from pokeemerald with battle-engine upgrade; data layout differs from vanilla, not UPR-compatible.",
+   "color": "#3D6B7A",
+   "notes": "GitHub release v1.13 (2021-11-28) ships as a zip; patch format inside not inspected.",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat"
+   ]
+  },
+  {
+   "id": "emerald-rogue",
+   "name": "Pokémon Emerald Rogue",
+   "author": "Pokabbie",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "bps",
+   "latestVersion": "2.1",
+   "descriptionEn": "A roguelite reimagining of Emerald where routes, encounters, items and gym leaders are procedurally chosen on each run.",
+   "descriptionDe": "Eine Roguelite-Neuinterpretation von Smaragd, bei der Routen, Begegnungen, Items und Arenaleiter in jedem Run prozedural gewählt werden.",
+   "features": [
+    "Roguelite",
+    "Procedural runs",
+    "Modern mechanics",
+    "Fast battles",
+    "Short runs (3–4 h)"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "no",
+   "uprNote": "Decomp-based with heavily changed game flow; randomization is built into the hack itself.",
+   "color": "#5B4A7A",
+   "notes": "GitHub releases 'Vanilla v2.1' and 'EX v2.1' published 2026-05-17; the forum post header still says V2.0.1.",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "difficulty"
+   ]
+  },
+  {
+   "id": "run-and-bun",
+   "name": "Pokémon Run & Bun",
+   "author": "dekzeh",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "bps",
+   "latestVersion": "1.07",
+   "descriptionEn": "A difficult Emerald hack with a revamped Hoenn route, level caps tied to boss fights and modern mechanics, popular for Nuzlocke runs.",
+   "descriptionDe": "Ein schwerer Smaragd-Hack mit überarbeitetem Weg durch Hoenn, an Bosskämpfe gekoppelten Level-Caps und modernen Mechaniken, beliebt für Nuzlockes.",
+   "features": [
+    "Level caps",
+    "Modern mechanics",
+    "Revamped map",
+    "Physical/Special split",
+    "Fairy type"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "Decomp/expansion-based ROM; not UPR-compatible.",
+   "color": "#7A5A3A",
+   "live": "partial",
+   "liveNote": "rnb",
+   "notes": "Thread title says v1.07 (body references 1.06 download). Patch applied to Emerald (U).",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "features"
+   ]
+  },
+  {
+   "id": "elite-redux",
+   "name": "Pokémon Elite Redux",
+   "author": "darkyy92 (Elite Redux team)",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "bps",
+   "latestVersion": "2.65 Beta",
+   "descriptionEn": "A hard Emerald hack based on Inclement Emerald where Pokémon have multiple unique abilities, with selectable difficulty modes and level caps.",
+   "descriptionDe": "Ein schwerer Smaragd-Hack auf Basis von Inclement Emerald, in dem Pokémon mehrere eigene Fähigkeiten haben, mit wählbaren Schwierigkeitsgraden und Level-Caps.",
+   "features": [
+    "Multi-ability system",
+    "Level caps",
+    "Difficulty modes",
+    "Physical/Special split",
+    "Fairy type"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "Decomp-based with expanded data; not UPR-compatible.",
+   "color": "#6B3A5A",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat"
+   ]
+  },
+  {
+   "id": "emerald-imperium",
+   "name": "Pokémon Emerald Imperium",
+   "author": "iriv24",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "bps",
+   "latestVersion": "1.0",
+   "descriptionEn": "A difficulty-focused Emerald hack with built-in level caps and an option to set Pokémon directly to the cap.",
+   "descriptionDe": "Ein auf Schwierigkeit ausgelegter Smaragd-Hack mit eingebauten Level-Caps und der Option, Pokémon direkt auf das Cap zu setzen.",
+   "features": [
+    "Level caps",
+    "Modern mechanics",
+    "Difficulty hack"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "Decomp/expansion-based ROM; not UPR-compatible.",
+   "color": "#7A3B3B",
+   "notes": "Thread announces version 1.0 (posted 2025-01-24, edited 2025-04-11); later updates may exist.",
+   "uncertain": true,
+   "uncertainFields": [
+    "latestVersion"
+   ]
+  },
+  {
+   "id": "scorched-silver",
+   "name": "Pokémon Scorched Silver",
+   "author": "Sloo",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "ups",
+   "latestVersion": "1.3",
+   "descriptionEn": "A Johto adventure built on Emerald with the pokeemerald expansion, featuring a new story around Team Phoenix and Celebi.",
+   "descriptionDe": "Ein Johto-Abenteuer auf Smaragd-Basis mit der pokeemerald-Expansion und einer neuen Geschichte um Team Phoenix und Celebi.",
+   "features": [
+    "Johto setting",
+    "Physical/Special split",
+    "Fairy type",
+    "Gen 8 Pokémon"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "no",
+   "uprNote": "pokeemerald-expansion ROM; not UPR-compatible.",
+   "color": "#8A8F99",
+   "uncertain": true,
+   "uncertainFields": [
+    "difficulty"
+   ]
+  },
+  {
+   "id": "modern-emerald",
+   "name": "Pokémon Modern Emerald",
+   "author": "resetes12",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "bps",
+   "latestVersion": "3.6",
+   "descriptionEn": "An open-source, near-vanilla Emerald enhancement with optional modern mechanics, quality-of-life features and simple difficulty modes.",
+   "descriptionDe": "Eine quelloffene, nah am Original bleibende Smaragd-Erweiterung mit optionalen modernen Mechaniken, Komfortfunktionen und einfachen Schwierigkeitsmodi.",
+   "features": [
+    "Optional Physical/Special split",
+    "Optional Fairy type",
+    "Double-speed battles",
+    "QoL",
+    "Difficulty modes"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "no",
+   "uprNote": "Decomp-based; not UPR-compatible.",
+   "color": "#4A7A6A",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat"
+   ]
+  },
+  {
+   "id": "emerald-seaglass",
+   "name": "Pokémon Emerald Seaglass",
+   "author": "Nemo622",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "ips",
+   "latestVersion": null,
+   "descriptionEn": "An Emerald hack with a cozy Game Boy Color-style visual overhaul and all Gen 1–3 Pokémon obtainable.",
+   "descriptionDe": "Ein Smaragd-Hack mit gemütlicher Grafik im Game-Boy-Color-Stil, in dem alle Pokémon der Gen 1–3 erhältlich sind.",
+   "features": [
+    "GBC-style graphics",
+    "Gens 1–3",
+    "QoL",
+    "DexNav"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "unknown",
+   "uprNote": "Not tested.",
+   "color": "#5A8A8A",
+   "notes": "Author's Ko-fi page hosts the patch; release (Aug 2024) details from the author's announcement, version number not verified.",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "latestVersion",
+    "features"
+   ]
+  },
+  {
+   "id": "too-many-types",
+   "name": "Pokémon Too Many Types",
+   "author": "Kobazco, CannonsCreative, MarinePez (commissioned by Alpharad)",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "bps",
+   "latestVersion": "1.6",
+   "descriptionEn": "An Emerald hack on pokeemerald-expansion with dozens of new types (over 50 in all), up to three types per Pokémon, 118 new moves and a regional dex of 295 retyped Pokémon.",
+   "descriptionDe": "Ein Smaragd-Hack auf Basis der pokeemerald-Expansion mit Dutzenden neuen Typen (über 50 insgesamt), bis zu drei Typen pro Pokémon, 118 neuen Attacken und einem Regionaldex aus 295 umgetypten Pokémon.",
+   "features": [
+    "Over 50 types",
+    "Up to three types",
+    "Regional dex of 295",
+    "Randomized trainers"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "no",
+   "uprNote": "pokeemerald-expansion ROM with its own type table; not UPR-compatible.",
+   "color": "#8A4FA8",
+   "live": "partial",
+   "liveNote": "types",
+   "notes": "Official thread (Sep 2023): v1.6, apply to Pokémon Emerald (US). Credits RHH pokeemerald-expansion. Checked in souldew 2.3.1 with the v1.6 BPS (result CRC32 E91FEF2D, the same as a pre-patched v1.6 ROM): team, place, battles and catches read live; its own types (57 besides '???') are unknown to souldew.",
+   "uncertain": true,
+   "uncertainFields": [
+    "difficulty"
+   ],
+   "romCrc32": [
+    "E91FEF2D"
+   ],
+   "patchSha1": "647e6b120cd1eb7290f78c97e8f0605649fee38e"
+  },
+  {
+   "id": "too-many-types-2",
+   "name": "Pokémon Too Many Types 2",
+   "author": "Too Many Productions (directed by Alpharad)",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": "bps",
+   "latestVersion": null,
+   "descriptionEn": "The sequel to Too Many Types: 80 types, up to three per Pokémon, a new story in a changed Hoenn, a regional dex of 398, level scaling and Mega Evolutions.",
+   "descriptionDe": "Die Fortsetzung von Too Many Types: 80 Typen, bis zu drei pro Pokémon, eine neue Geschichte in einem veränderten Hoenn, ein Regionaldex mit 398 Pokémon, Level-Anpassung und Mega-Entwicklungen.",
+   "features": [
+    "80 types",
+    "Up to three types",
+    "Regional dex of 398",
+    "Level scaling",
+    "Mega Evolution",
+    "DexNav"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "no",
+   "uprNote": "pokeemerald-expansion ROM with its own type table; not UPR-compatible.",
+   "color": "#6B3FA0",
+   "live": "partial",
+   "liveNote": "types",
+   "notes": "Official thread (Dec 2025): apply to Pokémon Emerald (US); credits the RHH pokeemerald-expansion. Checked in souldew 2.3.1 with a pre-patched v1.5.2 ROM (CRC32 D25FBCCC) and an older BPS patch (\"1.1.1 mirror\", result CRC32 69ECC373): team, place, battles and catches read live; its own types (80) are unknown to souldew.",
+   "uncertain": true,
+   "uncertainFields": [
+    "latestVersion",
+    "difficulty"
+   ],
+   "romCrc32": [
+    "D25FBCCC",
+    "69ECC373"
+   ]
+  },
+  {
+   "id": "quetzal",
+   "name": "Pokémon Quetzal",
+   "author": "TohmaRH",
+   "baseGameId": "pokemon-emerald",
+   "baseCrc32": "1F1C08FB",
+   "system": "gba",
+   "patchFormat": null,
+   "latestVersion": "Alpha 9v1",
+   "descriptionEn": "An Emerald hack with Pokémon from every generation and some of its own. You pick where to start – Kanto, Johto or Hoenn – and its own options at the start turn on a randomizer, Nuzlocke rules and harder battles.",
+   "descriptionDe": "Ein Smaragd-Hack mit Pokémon aus allen Generationen und eigenen dazu. Du wählst, wo du startest – Kanto, Johto oder Hoenn –, und eigene Optionen beim Start schalten einen Randomizer, Nuzlocke-Regeln und schwerere Kämpfe ein.",
+   "features": [
+    "All Gens 1–9",
+    "Its own Pokémon",
+    "Start in Kanto, Johto or Hoenn",
+    "Built-in randomizer",
+    "Built-in Nuzlocke mode",
+    "Wild Pokémon in the overworld"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "32 MB pokeemerald-based ROM; UPR ZX refuses it (checked: 'ROM is not supported'). The hack has a randomizer of its own in its new-game options.",
+   "color": "#2F7D5B",
+   "live": "partial",
+   "liveNote": "quetzal",
+   "notes": "Recognised by its header (title 'PKM QUETZAL' with Emerald's code BPEE – romTitle/romCode), so every version is, not only the checked one. Checked in souldew 3.0 with a pre-patched English Alpha 9v1 ROM (CRC32 E655684C): team, place, battles and catches read live (a new game: Sprigatito from Oak, the rival's Squirtle, a Pidgey caught on Route 1).",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "latestVersion",
+    "difficulty"
+   ],
+   "romCrc32": [
+    "E655684C"
+   ],
+   "romTitle": "PKM QUETZAL",
+   "romCode": "BPEE",
+   "ownRandomizer": true
+  },
+  {
+   "id": "light-platinum",
+   "name": "Pokémon Light Platinum",
+   "author": "Wesley FG",
+   "baseGameId": "pokemon-ruby",
+   "baseCrc32": "F0815EE7",
+   "system": "gba",
+   "patchFormat": "ips",
+   "latestVersion": null,
+   "descriptionEn": "A classic Ruby-based hack set in the new Zhery region with a new story and Pokémon from Gens 1–4.",
+   "descriptionDe": "Ein klassischer Hack auf Rubin-Basis in der neuen Region Zhery mit neuer Geschichte und Pokémon aus Gen 1–4.",
+   "features": [
+    "New region",
+    "Gens 1–4",
+    "Classic binary hack"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "unknown",
+   "uprNote": "Binary hack; not tested with UPR.",
+   "color": "#8A7A4A",
+   "notes": "Thread offers patches for Ruby (U) v1.0 (F0815EE7) and v1.1 (61641576).",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "latestVersion",
+    "features",
+    "descriptionEn",
+    "descriptionDe"
+   ]
+  },
+  {
+   "id": "polished-crystal",
+   "name": "Pokémon Polished Crystal",
+   "author": "Rangi",
+   "baseGameId": "pokemon-crystal",
+   "baseCrc32": "EE6F5188",
+   "system": "gbc",
+   "patchFormat": null,
+   "latestVersion": "3.2.3",
+   "descriptionEn": "An extensive enhancement of Crystal built from the pret disassembly, with expanded content, updated mechanics and an optional 'faithful' variant.",
+   "descriptionDe": "Eine umfangreiche Erweiterung von Kristall auf Basis der pret-Disassembly mit mehr Inhalten, aktualisierten Mechaniken und optionaler 'faithful'-Variante.",
+   "features": [
+    "Physical/Special split",
+    "Fairy type",
+    "Faithful variant",
+    "Expanded post-game",
+    "QoL"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "Rebuilt from source with different data layout; UPR ZX only supports vanilla Crystal (and Speedchoice).",
+   "color": "#4A6F8A",
+   "notes": "v3.2.3 (GitHub, 2025-12-12) ships prebuilt .gbc files plus 3DS VC .patch files, no IPS/BPS; older releases had IPS patches for Crystal (UE) 1.0.",
+   "uncertain": true,
+   "uncertainFields": [
+    "nuzlockeFriendly"
+   ]
+  },
+  {
+   "id": "crystal-clear",
+   "name": "Pokémon Crystal Clear",
+   "author": "ShockSlayer",
+   "baseGameId": "pokemon-crystal",
+   "baseCrc32": null,
+   "system": "gbc",
+   "patchFormat": "bps",
+   "latestVersion": null,
+   "descriptionEn": "An open-world Crystal hack where you choose your starter and starting town, and gym battles scale with your badge count.",
+   "descriptionDe": "Ein Open-World-Hack von Kristall, in dem Starter und Startstadt frei wählbar sind und Arenakämpfe mit der Orden-Zahl skalieren.",
+   "features": [
+    "Open world",
+    "Scaling gyms",
+    "Choose starter & start town",
+    "Following Pokémon"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "unknown",
+   "uprNote": "Not tested.",
+   "color": "#5F9AAE",
+   "notes": "Official page states the .bps patch is distributed only via the Crystal Clear Discord; current version not verifiable from public pages.",
+   "uncertain": true,
+   "uncertainFields": [
+    "baseCrc32",
+    "latestVersion"
+   ]
+  },
+  {
+   "id": "prism",
+   "name": "Pokémon Prism",
+   "author": "RainbowDevs (Koolboyman)",
+   "baseGameId": "pokemon-crystal",
+   "baseCrc32": null,
+   "system": "gbc",
+   "patchFormat": null,
+   "latestVersion": "0.95.0254",
+   "descriptionEn": "A heavily customized Crystal mod set in the new Naljo region with new mechanics; development continues as patches on the RainbowDevs site.",
+   "descriptionDe": "Eine stark angepasste Kristall-Modifikation in der neuen Region Naljo mit neuen Mechaniken; die Entwicklung läuft als Patches über die RainbowDevs-Seite weiter.",
+   "features": [
+    "New region",
+    "New mechanics",
+    "Browser patcher"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "no",
+   "uprNote": "Heavily rebuilt Crystal mod; not UPR-compatible.",
+   "color": "#7A4A8A",
+   "notes": "Status: maintained by RainbowDevs; latest listed 0.95.0254 (released 2023-08-24). Patched via the site's in-browser patcher (format not stated, believed to be BSP). The PokéCommunity 'Final Version' thread is an April Fools post.",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "baseCrc32",
+    "difficulty"
+   ]
+  },
+  {
+   "id": "crystal-legacy",
+   "name": "Pokémon Crystal Legacy",
+   "author": "cRz Shadows",
+   "baseGameId": "pokemon-crystal",
+   "baseCrc32": null,
+   "system": "gbc",
+   "patchFormat": "ips",
+   "latestVersion": "1.3.1",
+   "descriptionEn": "A Crystal enhancement that keeps the original feel while fixing balance issues and adding quality-of-life features and an optional hardcore mode.",
+   "descriptionDe": "Eine Kristall-Erweiterung, die das Originalgefühl bewahrt, Balance-Probleme behebt und Komfortfunktionen sowie einen optionalen Hardcore-Modus ergänzt.",
+   "features": [
+    "Vanilla+",
+    "QoL",
+    "Hardcore mode",
+    "Rebalanced"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "UPR ZX can't read it: tested with the 1.3.1 release's patch for Crystal (USA) – UPR stops while loading the game.",
+   "color": "#5C7FA0",
+   "notes": "Release 1.3.1 (2024-08-30); 1.3.0 assets named 'IPS Patches'.",
+   "uncertain": true,
+   "uncertainFields": [
+    "baseCrc32"
+   ]
+  },
+  {
+   "id": "yellow-legacy",
+   "name": "Pokémon Yellow Legacy",
+   "author": "cRz Shadows",
+   "baseGameId": "pokemon-yellow",
+   "baseCrc32": "7D527D62",
+   "system": "gb",
+   "patchFormat": "ips",
+   "latestVersion": "1.0.10",
+   "descriptionEn": "A Yellow enhancement that fixes Gen 1 balance problems and adds quality-of-life features while keeping the original feel.",
+   "descriptionDe": "Eine Gelb-Erweiterung, die Balance-Probleme der Gen 1 behebt und Komfortfunktionen ergänzt, ohne das Originalgefühl zu verlieren.",
+   "features": [
+    "Vanilla+",
+    "QoL",
+    "Rebalanced",
+    "Hardcore mode"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "pret-based build; UPR expects vanilla Yellow, expect issues.",
+   "color": "#C2A04A",
+   "notes": "Release notes give base Yellow SHA-1 cc7d0326…, which matches No-Intro Yellow (USA, Europe) CRC 7D527D62.",
+   "uncertain": true,
+   "uncertainFields": [
+    "features"
+   ]
+  },
+  {
+   "id": "shin-pokemon",
+   "name": "Shin Pokémon Red/Blue",
+   "author": "jojobear13",
+   "baseGameId": "pokemon-red",
+   "baseCrc32": "9F7FDD53",
+   "system": "gb",
+   "patchFormat": "bps",
+   "latestVersion": "1.25.0",
+   "descriptionEn": "A community enhancement patch for Red and Blue based on the pret disassembly, fixing bugs and adding optional features while staying close to the original.",
+   "descriptionDe": "Ein Community-Verbesserungspatch für Rot und Blau auf Basis der pret-Disassembly, der Fehler behebt und optionale Funktionen ergänzt, ohne vom Original abzuweichen.",
+   "features": [
+    "Bug fixes",
+    "Vanilla+",
+    "Optional features"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": false,
+   "uprCompatible": "unknown",
+   "uprNote": "pret-based build; not tested with UPR.",
+   "color": "#A84A44",
+   "notes": "Red patches target USA Red (CRC 9F7FDD53); Blue/Green patches target USA Blue (CRC D6DA8A1A)."
+  },
+  {
+   "id": "blue-kaizo",
+   "name": "Pokémon Blue Kaizo",
+   "author": "SinisterHoodedFigure",
+   "baseGameId": "pokemon-blue",
+   "baseCrc32": null,
+   "system": "gb",
+   "patchFormat": "ips",
+   "latestVersion": "4.5",
+   "descriptionEn": "An extremely hard edit of Pokémon Blue with tougher trainers inspired by Pokémon Stadium.",
+   "descriptionDe": "Eine extrem schwere Bearbeitung von Pokémon Blau mit stärkeren Trainern nach Vorbild von Pokémon Stadium.",
+   "features": [
+    "Kaizo difficulty",
+    "Gen 1 mechanics"
+   ],
+   "difficulty": "kaizo",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "Binary hack on vanilla data; not tested.",
+   "color": "#2E4A6E",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "baseCrc32"
+   ]
+  },
+  {
+   "id": "crystal-kaizo",
+   "name": "Pokémon Crystal Kaizo",
+   "author": "SinisterHoodedFigure",
+   "baseGameId": "pokemon-crystal",
+   "baseCrc32": null,
+   "system": "gbc",
+   "patchFormat": "ips",
+   "latestVersion": null,
+   "descriptionEn": "The official sequel to Blue Kaizo: a very hard edit of Crystal with significantly stronger trainers.",
+   "descriptionDe": "Der offizielle Nachfolger von Blue Kaizo: eine sehr schwere Bearbeitung von Kristall mit deutlich stärkeren Trainern.",
+   "features": [
+    "Kaizo difficulty",
+    "Gen 2 mechanics"
+   ],
+   "difficulty": "kaizo",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "Binary hack on vanilla data; not tested.",
+   "color": "#2F5F70",
+   "uncertain": true,
+   "uncertainFields": [
+    "baseCrc32",
+    "latestVersion"
+   ]
+  },
+  {
+   "id": "renegade-platinum",
+   "name": "Pokémon Renegade Platinum",
+   "author": "Drayano",
+   "baseGameId": "pokemon-platinum",
+   "baseCrc32": null,
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": "1.3.0",
+   "descriptionEn": "An enhancement hack of Platinum with tougher trainers, wider Pokémon availability and Fairy type, in the style of Drayano's other hacks.",
+   "descriptionDe": "Ein Erweiterungs-Hack von Platin mit stärkeren Trainern, mehr verfügbaren Pokémon und Feen-Typ im Stil von Drayanos anderen Hacks.",
+   "features": [
+    "Fairy type",
+    "All 493 Pokémon",
+    "Harder trainers",
+    "Rebalanced stats",
+    "Increased shiny rate"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "UPR ZX can't read it: tested 1.3.0 on Platinum (USA) – UPR stops while loading the game. The hack's RandomiseInstructions.txt describes a manual way instead.",
+   "color": "#5A5570",
+   "notes": "Latest Version v1.3.0 (2019-04-16) per Drayano's Project Pokémon post. Applies to Platinum USA; exact revision not verified.",
+   "uncertain": true,
+   "uncertainFields": [
+    "baseCrc32",
+    "features"
+   ]
+  },
+  {
+   "id": "sacred-gold",
+   "name": "Pokémon Sacred Gold",
+   "author": "Drayano",
+   "baseGameId": "pokemon-heartgold",
+   "baseCrc32": "C180A0E9",
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": "1.05",
+   "descriptionEn": "An enhancement hack of HeartGold with harder trainers, all 493 Pokémon obtainable and trade evolutions replaced by items.",
+   "descriptionDe": "Ein Erweiterungs-Hack von HeartGold mit stärkeren Trainern, allen 493 Pokémon und durch Items ersetzten Tauschentwicklungen.",
+   "features": [
+    "All 493 Pokémon",
+    "Harder trainers",
+    "No trade evolutions",
+    "Classic variant"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "Vanilla Gen 4 formats with edited scripts; not tested.",
+   "color": "#A88A3A",
+   "notes": "Drayano's GBAtemp thread lists 'Current Version 1.05' with Complete and Classic patches; requires a clean HeartGold ROM.",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "baseCrc32"
+   ]
+  },
+  {
+   "id": "storm-silver",
+   "name": "Pokémon Storm Silver",
+   "author": "Drayano",
+   "baseGameId": "pokemon-soulsilver",
+   "baseCrc32": "D8EA6090",
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": "1.05",
+   "descriptionEn": "The SoulSilver counterpart of Sacred Gold, with harder trainers, all 493 Pokémon obtainable and trade evolutions replaced by items.",
+   "descriptionDe": "Das SoulSilver-Gegenstück zu Sacred Gold mit stärkeren Trainern, allen 493 Pokémon und durch Items ersetzten Tauschentwicklungen.",
+   "features": [
+    "All 493 Pokémon",
+    "Harder trainers",
+    "No trade evolutions",
+    "Classic variant"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "Vanilla Gen 4 formats with edited scripts; not tested.",
+   "color": "#7A8696",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "baseCrc32"
+   ]
+  },
+  {
+   "id": "blaze-black-2-redux",
+   "name": "Pokémon Blaze Black 2 Redux",
+   "author": "Drayano",
+   "baseGameId": "pokemon-black-2",
+   "baseCrc32": "D4427FD1",
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": "1.4.1",
+   "descriptionEn": "Drayano's revised version of Blaze Black 2 with harder trainers, broad Pokémon availability and updated mechanics.",
+   "descriptionDe": "Drayanos überarbeitete Fassung von Blaze Black 2 mit stärkeren Trainern, großer Pokémon-Auswahl und aktualisierten Mechaniken.",
+   "features": [
+    "Fairy type",
+    "Harder trainers",
+    "Rebalanced stats",
+    "Challenge mode"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "yes",
+   "uprNote": "Tested 1.4.1 (Complete) on Black 2 (USA, Europe) with all of souldew's presets: works; gifts and legendaries stay as in the hack, its Fairy type is kept.",
+   "color": "#2F3A44",
+   "notes": "No dedicated official Redux release page found. Version 1.4.1 seen only in community tools; the original (non-Redux) release is 1.1.",
+   "uncertain": true,
+   "uncertainFields": [
+    "latestVersion",
+    "patchFormat",
+    "features",
+    "baseCrc32"
+   ]
+  },
+  {
+   "id": "volt-white-2-redux",
+   "name": "Pokémon Volt White 2 Redux",
+   "author": "Drayano",
+   "baseGameId": "pokemon-white-2",
+   "baseCrc32": "777EB04F",
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": "1.4.1",
+   "descriptionEn": "The White 2 counterpart of Blaze Black 2 Redux, with harder trainers, broad Pokémon availability and updated mechanics.",
+   "descriptionDe": "Das Weiß-2-Gegenstück zu Blaze Black 2 Redux mit stärkeren Trainern, großer Pokémon-Auswahl und aktualisierten Mechaniken.",
+   "features": [
+    "Fairy type",
+    "Harder trainers",
+    "Rebalanced stats",
+    "Challenge mode"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "Not tested.",
+   "color": "#B0A898",
+   "notes": "See Blaze Black 2 Redux.",
+   "uncertain": true,
+   "uncertainFields": [
+    "latestVersion",
+    "patchFormat",
+    "features",
+    "baseCrc32"
+   ]
+  },
+  {
+   "id": "boundless-black-2",
+   "name": "Pokémon Boundless Black 2",
+   "author": "magickappy",
+   "baseGameId": "pokemon-black-2",
+   "baseCrc32": "D4427FD1",
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": "1.0.8",
+   "descriptionEn": "A Black 2 hack with all 1,025 Pokémon, Mega Evolution, regional forms and Johto as a second region.",
+   "descriptionDe": "Ein Schwarz-2-Hack mit allen 1.025 Pokémon, Mega-Entwicklung, regionalen Formen und Johto als zweiter Region.",
+   "features": [
+    "All 1,025 Pokémon",
+    "Mega Evolution",
+    "Regional forms",
+    "Johto as a second region"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "no",
+   "uprNote": "It has a game code of its own (IMWE) and 1,025 Pokémon, 1,179 items and Generation 9's moves; UPR ZX only knows Black 2's data and doesn't load it. The community randomizers made for it are days old and personal projects – souldew doesn't use them.",
+   "color": "#3A3550",
+   "live": "partial",
+   "liveNote": "bb2",
+   "notes": "Released 28 November 2026 on the author’s GitHub: an xdelta patch for Black 2 (USA, Europe) in the download/ folder of its repository (not a release), whose result has the game code IMWE instead of IREO – recognised by that code (romCode; shared/hackprofiles.mjs), every version. Checked with the real v1.0.8 ROM from a new game to Route 19 – docs/TESTED_GAMES.md › Boundless Black 2 says what was checked and what wasn't yet.",
+   "uncertain": true,
+   "uncertainFields": [
+    "latestVersion",
+    "difficulty",
+    "nuzlockeFriendly",
+    "features"
+   ],
+   "romCode": "IMWE"
+  },
+  {
+   "id": "blaze-black",
+   "name": "Pokémon Blaze Black",
+   "author": "Drayano",
+   "baseGameId": "pokemon-black",
+   "baseCrc32": "4F6E5580",
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": "3.1",
+   "descriptionEn": "Drayano's enhancement of Black with harder trainers and all 649 Pokémon obtainable; a 'clean' variant keeps vanilla Pokémon data.",
+   "descriptionDe": "Drayanos Erweiterung von Schwarz mit stärkeren Trainern und allen 649 Pokémon; eine 'Clean'-Variante behält die Original-Pokémon-Daten.",
+   "features": [
+    "All 649 Pokémon",
+    "Harder trainers",
+    "Clean variant"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "Not tested.",
+   "color": "#34343A",
+   "notes": "Current Version 3.1 (24 Dec 2011) per the PokéCommunity thread.",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "baseCrc32"
+   ]
+  },
+  {
+   "id": "volt-white",
+   "name": "Pokémon Volt White",
+   "author": "Drayano",
+   "baseGameId": "pokemon-white",
+   "baseCrc32": "B552501C",
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": "3.1",
+   "descriptionEn": "The White counterpart of Blaze Black, with harder trainers and all 649 Pokémon obtainable.",
+   "descriptionDe": "Das Weiß-Gegenstück zu Blaze Black mit stärkeren Trainern und allen 649 Pokémon.",
+   "features": [
+    "All 649 Pokémon",
+    "Harder trainers",
+    "Clean variant"
+   ],
+   "difficulty": "hard",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "Not tested.",
+   "color": "#B5B0A4",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "baseCrc32"
+   ]
+  },
+  {
+   "id": "black-2-kaizo",
+   "name": "Pokémon Black 2 Kaizo",
+   "author": "sauceyaTTa",
+   "baseGameId": "pokemon-black-2",
+   "baseCrc32": "D4427FD1",
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": null,
+   "descriptionEn": "An all-double-battle difficulty hack of Black 2 with about 450 available Pokémon and balance and quality-of-life changes.",
+   "descriptionDe": "Ein Schwierigkeits-Hack von Schwarz 2 nur mit Doppelkämpfen, rund 450 verfügbaren Pokémon sowie Balance- und Komfortänderungen.",
+   "features": [
+    "Kaizo difficulty",
+    "All double battles",
+    "~450 Pokémon",
+    "Hidden Abilities",
+    "QoL"
+   ],
+   "difficulty": "kaizo",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "Not tested.",
+   "color": "#2A333C",
+   "notes": "Public release thread opened 2022-10-31.",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat",
+    "baseCrc32",
+    "latestVersion"
+   ]
+  },
+  {
+   "id": "definitive-heartgold",
+   "name": "Pokémon Definitive HeartGold",
+   "author": "BigNation",
+   "baseGameId": "pokemon-heartgold",
+   "baseCrc32": "C180A0E9",
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": null,
+   "descriptionEn": "An enhanced HeartGold with revamped trainers, all 493 Pokémon obtainable and many quality-of-life changes, harder than vanilla but below Kaizo level.",
+   "descriptionDe": "Ein verbessertes HeartGold mit überarbeiteten Trainern, allen 493 Pokémon und vielen Komfortänderungen; schwerer als das Original, aber unter Kaizo-Niveau.",
+   "features": [
+    "All 493 Pokémon",
+    "QoL",
+    "Revamped trainers",
+    "No trade evolutions",
+    "Gen 4 types (no Fairy)"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "yes",
+   "uprNote": "Stock UPR ZX 4.6.1 crashes on this hack; souldew's randomizer bridge skips the broken static-encounter offsets and protects two intro scripts, so randomizing works.",
+   "color": "#B0904A",
+   "notes": "Release thread 2025-12-20, marked COMPLETE; no version number published. Base HeartGold (USA) CRC C180A0E9 confirmed by the patch ReadMe.",
+   "patchSha1": "80fa3c0b16a72240e55eeeac9a017000275d36ae",
+   "liveTracking": true
+  },
+  {
+   "id": "definitive-platinum",
+   "name": "Pokémon Definitive Platinum",
+   "author": "BigNation",
+   "baseGameId": "pokemon-platinum",
+   "baseCrc32": "69D628E8",
+   "system": "nds",
+   "patchFormat": "xdelta",
+   "latestVersion": null,
+   "descriptionEn": "An enhanced Platinum with revamped trainers and quality-of-life changes such as reusable Repels and Gen 5 Rare Candy use, harder than vanilla but below Kaizo level.",
+   "descriptionDe": "Ein verbessertes Platin mit überarbeiteten Trainern und Komfortänderungen wie wiederverwendbaren Schutz-Items und Sonderbonbons nach Gen-5-Art; schwerer als das Original, aber unter Kaizo-Niveau.",
+   "features": [
+    "QoL",
+    "Revamped trainers",
+    "Reusable Repels"
+   ],
+   "difficulty": "casual",
+   "nuzlockeFriendly": true,
+   "uprCompatible": "unknown",
+   "uprNote": "Not tested; the HeartGold sibling breaks stock UPR, so expect similar problems.",
+   "color": "#6A6672",
+   "notes": "Thread says to use a Platinum Rev. 1 ROM -> No-Intro 'Pokemon - Platinum Version (USA) (Rev 1)' CRC 69D628E8 (USA assumed).",
+   "uncertain": true,
+   "uncertainFields": [
+    "patchFormat"
+   ]
+  }
+ ]
+}

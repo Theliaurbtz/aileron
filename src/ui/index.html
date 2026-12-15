@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>Aileron</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <nav class="side">
+      <div class="brand"><div class="brand-logo">A</div><b>Aileron</b></div>
+      <button class="nav on" data-page="library">🎮 Bibliothèque</button>
+      <button class="nav" data-page="saves">💾 Sauvegardes</button>
+      <button class="nav" data-page="ap">🌐 Archipelago</button>
+      <button class="nav" data-page="settings">⚙️ Réglages</button>
+      <button class="nav" data-page="help">❔ Aide</button>
+      <div class="spacer"></div>
+      <button class="tool" id="open-types">📊 Table des types</button>
+      <button class="tool" id="open-panel">📡 Panneau en direct</button>
+    </nav>
+    <main class="main" id="main"></main>
+  </div>
+  <div id="toasts"></div>
+  <dialog id="dlg"></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

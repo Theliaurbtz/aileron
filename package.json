@@ -1,0 +1,46 @@
+{
+  "name": "aileron",
+  "productName": "Aileron",
+  "version": "0.2.4",
+  "description": "Lanceur simple pour BizHawk : bibliothèque, sauvegardes, table des types, panneau en direct Pokémon et Archipelago.",
+  "license": "GPL-3.0-or-later",
+  "author": "Theliau",
+  "type": "module",
+  "main": "src/main.mjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.mjs",
+    "dist:win": "electron-builder --win zip --x64"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "app.aileron.launcher",
+    "productName": "Aileron",
+    "files": [
+      "src/**/*",
+      "lua/**/*",
+      "vendor/**/*",
+      "LICENSE",
+      "NOTICE.md",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Aileron-${version}-windows-x64.${ext}"
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "asar": false
+  }
+}

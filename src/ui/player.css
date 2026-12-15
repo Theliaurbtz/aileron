@@ -1,0 +1,35 @@
+/* La fenêtre du jeu : barre du haut, le jeu à gauche, le panneau en direct à droite. */
+body.player { overflow: hidden; }
+.pbar { display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: var(--bg2); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.pbar .title { font-weight: 650; margin-right: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px; }
+.pbar button { padding: 6px 10px; }
+.pbar .sep { width: 1px; align-self: stretch; background: var(--line); margin: 0 4px; }
+.speeds { display: inline-flex; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
+.speeds button { border: 0; border-radius: 0; background: transparent; padding: 6px 11px; font-variant-numeric: tabular-nums; }
+.speeds button + button { border-left: 1px solid var(--line); }
+.speeds button.on { background: var(--accent2); color: #08150f; font-weight: 700; }
+.real { font-size: 12px; color: var(--muted); min-width: 92px; font-variant-numeric: tabular-nums; }
+.real.slow { color: var(--warn); }
+.ap { font-size: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.ap .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--faint); }
+.ap.listening .dot { background: var(--warn); }
+.ap.connected { color: var(--text); border-color: var(--accent2); }
+.ap.connected .dot { background: var(--accent); }
+.pmain { flex: 1; display: flex; min-height: 0; }
+.stage { flex: 1; position: relative; background: #000; min-width: 0; }
+#game { position: absolute; inset: 0; }
+/* l'habillage d'EmulatorJS est caché : l'appli a ses propres boutons */
+.ejs_context_menu, .ejs_menu_bar, .ejs_virtualGamepad_parent, .ejs_message, .ejs_popup_container { display: none !important; }
+.ejs_canvas { image-rendering: pixelated; }
+.ejs_canvas, .ejs_canvas_parent { cursor: default !important; }
+.boot { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 14px; color: var(--muted); background: #000; z-index: 5; text-align: center; padding: 20px; }
+.boot.err { color: var(--bad); }
+.spinner { width: 34px; height: 34px; border-radius: 50%; border: 3px solid var(--line); border-top-color: var(--accent); animation: spin 1s linear infinite; }
+.boot.err .spinner { display: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.side { width: 380px; border-left: 1px solid var(--line); background: var(--bg); overflow: auto; }
+.side.hidden { display: none; }
+.side .panel { min-height: 100%; }
+.pkeys { padding: 6px 12px; font-size: 12px; color: var(--muted); background: var(--bg2); border-top: 1px solid var(--line); display: flex; gap: 14px; flex-wrap: wrap; }
+.pkeys kbd { font-family: var(--mono); background: var(--card2); border: 1px solid var(--line); border-radius: 5px; padding: 0 6px; color: var(--text); }
+.pause-veil { position: absolute; inset: 0; display: grid; place-items: center; background: #0008; color: var(--text); font-size: 18px; font-weight: 650; pointer-events: none; z-index: 4; }

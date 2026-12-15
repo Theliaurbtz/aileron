@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' blob: data:; script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' aileron://game blob: data:">
+  <title>Aileron</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="player.css">
+</head>
+<body class="player">
+  <header class="pbar" id="bar"></header>
+  <main class="pmain">
+    <section class="stage" id="stage">
+      <div id="game"></div>
+      <div class="boot" id="boot"><div class="spinner"></div><div id="bootText">Préparation du jeu…</div></div>
+    </section>
+    <aside class="side" id="side">
+      <div class="panel" id="panel"></div>
+    </aside>
+  </main>
+  <footer class="pkeys" id="keys"></footer>
+  <div id="toasts"></div>
+  <script type="module" src="player.js"></script>
+</body>
+</html>
