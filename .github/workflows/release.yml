@@ -1,0 +1,33 @@
+# Publie une version : pousser une étiquette vX.Y.Z (identique à la version de package.json) construit le zip Windows
+# et le met dans une « release » GitHub, où le bouton « Mettre à jour » d'Aileron va le chercher.
+name: Publier une version
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Vérifier que l'étiquette correspond à package.json
+        run: |
+          v=$(node -p "require('./package.json').version")
+          test "v$v" = "$GITHUB_REF_NAME" || { echo "package.json dit $v, l'étiquette dit $GITHUB_REF_NAME"; exit 1; }
+      - run: npm ci
+      - run: npm test
+      - run: npm run dist:win
+      - name: Créer la release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sed -n "/^## ${GITHUB_REF_NAME#v}\$/,/^## /p" CHANGELOG.md | sed '1d;/^## /d' > notes.md
+          gh release create "$GITHUB_REF_NAME" dist/Aileron-*-windows-x64.zip --title "Aileron ${GITHUB_REF_NAME#v}" --notes-file notes.md
