@@ -274,9 +274,15 @@ function integratedSram(g, data) {
       }) }, '⬆ Exporter'),
     ),
     h('p', { class: 'tiny muted' }, 'La sauvegarde en jeu est celle que tu fais dans le menu du jeu (chez BizHawk : NDS\\SaveRAM\\….SaveRAM) : elle passe d\'un émulateur à l\'autre. Les sauvegardes d\'état (QuickSave, .State) sont des photos de la console et restent dans leur émulateur.'),
-    h('p', { class: 'tiny muted' }, it.exists
-      ? `Celle que le jeu écrit quand tu sauvegardes dans le menu. Dernière : ${fmtDate(it.mtime)}.`
-      : 'Pas encore de sauvegarde en jeu. Au premier lancement, l\'appli reprend celle de BizHawk si elle la trouve.'),
+    it.exists
+      ? h('div', { class: 'row sram-file' },
+        h('span', { class: 'ic' }, '📄'),
+        h('div', { class: 'grow' },
+          h('div', {}, h('b', {}, 'Ta sauvegarde en jeu'), ` · ${Math.round(it.size / 1024)} Ko · modifiée ${fmtDate(it.mtime)}`),
+          it.from ? h('div', { class: 'tiny faint' }, `Importée ${fmtDate(it.from.at)} depuis ${it.from.name}`) : null,
+          h('div', { class: 'tiny faint' }, 'Le jeu la charge tout seul : lance-le et choisis « Continuer » dans son menu.')),
+      )
+      : h('p', { class: 'tiny muted' }, 'Pas encore de sauvegarde en jeu. Au premier lancement, l\'appli reprend celle de BizHawk si elle la trouve.'),
     h('div', { class: 'row' },
       h('button', { onclick: run(async () => {
         const c = await confirmDialog('Reprendre la sauvegarde de BizHawk ?', [h('p', {}, 'La sauvegarde en jeu de BizHawk remplace celle de l\'émulateur intégré. L\'actuelle est gardée dans le dossier « backups ».')], [['yes', 'Reprendre'], ['cancel', 'Annuler']]);
@@ -367,7 +373,9 @@ async function importFlow(g, file) {
   ], [['yes', 'Importer'], ['cancel', 'Annuler']]);
   if (choice !== 'yes') return;
   const r = await A.saves.import(g.id, c.file);
-  toast(`Sauvegarde importée.${r.backup ? ' L\'ancienne est gardée en copie.' : ''}`, 'good');
+  toast(`Sauvegarde importée dans « Sauvegarde en jeu » de ${g.name}. Lance le jeu et choisis « Continuer » dans son menu.${r.backup ? ' L\'ancienne est gardée en copie.' : ''}`, 'good');
+  savesGame = g.id;
+  go('saves');
   render();
 }
 

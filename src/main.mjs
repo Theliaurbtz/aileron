@@ -515,7 +515,7 @@ function registerIpc() {
   handle('saves:list', (id) => {
     const g = gameOr(id);
     const sram = saves.sramFile(dataDir, g.id);
-    const integ = existsSync(sram) ? { exists: true, path: sram, size: statSync(sram).size, mtime: statSync(sram).mtimeMs } : { exists: false, path: sram };
+    const integ = existsSync(sram) ? { exists: true, path: sram, size: statSync(sram).size, mtime: statSync(sram).mtimeMs, from: g.sramFrom || null } : { exists: false, path: sram };
     const states = [...saves.listIntegrated(g, dataDir).map((s) => ({ ...s, engine: 'integre' })), ...saves.listStates(g, bizHome(), dataDir).map((s) => ({ ...s, engine: 'bizhawk' }))]
       .sort((a, b) => b.mtime - a.mtime);
     return { states, saveRam: saves.saveRamInfo(g, bizHome()), integrated: integ, engine: engineFor(g), known: !!g.bizName };
@@ -560,6 +560,8 @@ function registerIpc() {
       const c = saves.checkSaveImport(g, null, file);
       if (!c.ok) throw new Error(c.error);
       const target = saves.writeSram(dataDir, g.id, c.bytes);
+      g.sramFrom = { name: basename(file), at: Date.now() };
+      store.save();
       // (le jeu tourne : la console redémarre avec la nouvelle sauvegarde)
       if (integrated.running && integrated.game?.id === id) integrated.command('loadSave', { bytes: c.bytes });
       return { target, backup: null, notes: c.notes, warn: c.warn };
@@ -595,6 +597,8 @@ function registerIpc() {
     const found = saves.findBizhawkSaveRam(g, bizHome());
     if (!found) throw new Error('Aucune sauvegarde de BizHawk trouvée pour ce jeu.');
     const target = saves.writeSram(dataDir, g.id, found.bytes);
+    g.sramFrom = { name: basename(found.file), at: Date.now() };
+    store.save();
     if (integrated.running && integrated.game?.id === id) integrated.command('loadSave', { bytes: found.bytes });
     return { target, from: found.file, notes: found.notes };
   });

@@ -1,5 +1,10 @@
 # Versions d'Aileron
 
+## 0.2.5
+- Sauvegardes : la sauvegarde en jeu importée (.SaveRAM de BizHawk, .sav, .dsv) s'affiche clairement dans l'onglet
+  Sauvegardes, avec sa date et le fichier d'où elle vient. Après un import, l'appli y va toute seule et rappelle qu'il
+  suffit de lancer le jeu et de choisir « Continuer ».
+
 ## 0.2.4
 - Bouton de mise à jour (Réglages → Mises à jour) : installe une nouvelle version sans rien décompresser, garde les
   sauvegardes et réglages, et propose tout seul les nouvelles versions publiées ici.

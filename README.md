@@ -9,7 +9,7 @@ L'ergonomie s'inspire de Souldew, et la lecture de la mémoire des jeux vient de
 
 ## Installer
 
-1. Décompresse `Aileron-0.2.4-windows-x64.zip` où tu veux (par exemple `C:\Jeux\Aileron`).
+1. Décompresse `Aileron-0.2.5-windows-x64.zip` où tu veux (par exemple `C:\Jeux\Aileron`).
 2. Lance `Aileron.exe`. Windows peut afficher « Windows a protégé votre ordinateur », car l'appli n'est pas signée :
    clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 3. Rien d'autre pour les jeux DS. BizHawk n'est utile que si tu choisis « BizHawk à côté » dans **Réglages** (ou pour

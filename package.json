@@ -1,7 +1,7 @@
 {
   "name": "aileron",
   "productName": "Aileron",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Lanceur simple pour BizHawk : bibliothèque, sauvegardes, table des types, panneau en direct Pokémon et Archipelago.",
   "license": "GPL-3.0-or-later",
   "author": "Theliau",
