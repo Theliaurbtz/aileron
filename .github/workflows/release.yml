@@ -1,10 +1,12 @@
-# Publie une version : pousser une étiquette vX.Y.Z (identique à la version de package.json) construit le zip Windows
-# et le met dans une « release » GitHub, où le bouton « Mettre à jour » d'Aileron va le chercher.
+# Publie une version : quand la version de package.json change sur main (et n'est pas encore publiée), construit le
+# zip Windows et le met dans une « release » GitHub vX.Y.Z, où le bouton « Mettre à jour » d'Aileron va le chercher.
 name: Publier une version
 
 on:
   push:
-    tags: ['v*']
+    branches: [main]
+    paths: [package.json]
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -18,16 +20,25 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: Vérifier que l'étiquette correspond à package.json
-        run: |
-          v=$(node -p "require('./package.json').version")
-          test "v$v" = "$GITHUB_REF_NAME" || { echo "package.json dit $v, l'étiquette dit $GITHUB_REF_NAME"; exit 1; }
-      - run: npm ci
-      - run: npm test
-      - run: npm run dist:win
-      - name: Créer la release
+      - name: Version déjà publiée ?
+        id: v
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          sed -n "/^## ${GITHUB_REF_NAME#v}\$/,/^## /p" CHANGELOG.md | sed '1d;/^## /d' > notes.md
-          gh release create "$GITHUB_REF_NAME" dist/Aileron-*-windows-x64.zip --title "Aileron ${GITHUB_REF_NAME#v}" --notes-file notes.md
+          v=$(node -p "require('./package.json').version")
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          if gh release view "v$v" >/dev/null 2>&1; then echo "new=false" >> "$GITHUB_OUTPUT"; else echo "new=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.v.outputs.new == 'true'
+        run: npm ci
+      - if: steps.v.outputs.new == 'true'
+        run: npm test
+      - if: steps.v.outputs.new == 'true'
+        run: npm run dist:win
+      - name: Créer la release
+        if: steps.v.outputs.new == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.v.outputs.version }}
+        run: |
+          sed -n "/^## $V\$/,/^## /p" CHANGELOG.md | sed '1d;/^## /d' > notes.md
+          gh release create "v$V" dist/Aileron-$V-windows-x64.zip --target "$GITHUB_SHA" --title "Aileron $V" --notes-file notes.md
